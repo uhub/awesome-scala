@@ -106,7 +106,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [jacksu/utils4s](https://github.com/jacksu/utils4s) - scala、spark使用过程中，各种测试用例以及相关资料整理
 * [pauljamescleary/scala-pet-store](https://github.com/pauljamescleary/scala-pet-store) - An implementation of the java pet store using FP techniques in scala
 * [softwaremill/bootzooka](https://github.com/softwaremill/bootzooka) - Template project to quickly start developing a Scala-based microservice or web application, with the build & project structure provided
-* [theiterators/akka-http-microservice](https://github.com/theiterators/akka-http-microservice) - Example of http (micro)service in Scala & akka-http
+* [theiterators/akka-http-microservice](https://github.com/theiterators/akka-http-microservice) - Example of http (micro)service in Scala & akka-http *(archived)*
 * [miguno/kafka-storm-starter](https://github.com/miguno/kafka-storm-starter) - [PROJECT IS NO LONGER MAINTAINED] Code examples that show to integrate Apache Kafka 0.8+ with Apache Storm 0.9+ and Apache Spark Streaming 1.1+, while using Apache Avro as the data serialization format. *(archived)*
 * [handsonscala/handsonscala](https://github.com/handsonscala/handsonscala) - Discussion and and code examples for the book Hands-on Scala Programming
 * [gvolpe/trading](https://github.com/gvolpe/trading) - 💱 Trading application written in Scala 3 that showcases an Event-Driven Architecture (EDA) and Functional Programming (FP)
@@ -129,7 +129,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [typelevel/CT_from_Programmers.scala](https://github.com/typelevel/CT_from_Programmers.scala) - Scala sample code for Bartosz Milewski's CT for Programmers *(archived)*
 * [playforscala/sample-applications](https://github.com/playforscala/sample-applications) - Sample applications that go with the book Play for Scala
 * [jaceklaskowski/scalania](https://github.com/jaceklaskowski/scalania) - Learn Scala by examples
-* [theiterators/reactive-microservices](https://github.com/theiterators/reactive-microservices) - Project showcasing different microservice communication styles using Scala, Akka, Play and other tools from Scala ecosystem
+* [theiterators/reactive-microservices](https://github.com/theiterators/reactive-microservices) - Project showcasing different microservice communication styles using Scala, Akka, Play and other tools from Scala ecosystem *(archived)*
 * [codeport/scala](https://github.com/codeport/scala) - LascoDan(Korea Scala Group) scala study
 * [concurrent-programming-in-scala/learning-examples](https://github.com/concurrent-programming-in-scala/learning-examples) - Code examples for the book Learning Concurrent Programming in Scala
 * [playframework/play-scala-rest-api-example](https://github.com/playframework/play-scala-rest-api-example) - Example Play Scala application showing REST API *(archived)*
@@ -142,15 +142,15 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [SidneyXu/AndroidDemoIn4Languages](https://github.com/SidneyXu/AndroidDemoIn4Languages) - Comparison among Java, Groovy, Scala, Kotlin in Android Development.
 * [playframework/play-scala-websocket-example](https://github.com/playframework/play-scala-websocket-example) - Example Play Scala application showing WebSocket use with Akka actors *(archived)*
 * [ilya-klyuchnikov/tapl-scala](https://github.com/ilya-klyuchnikov/tapl-scala) - Code from the book "Types and Programming Languages" in Scala
-* [jaspervz/todo-http4s-doobie](https://github.com/jaspervz/todo-http4s-doobie) - A sample project of a microservice using http4s, doobie, and circe.
 * [wiringbits/scala-webapp-template](https://github.com/wiringbits/scala-webapp-template) - A pragmatic skeleton to build web applications in Scala/Scala.js, including user registration, login, admin portal, and, deployments
+* [jaspervz/todo-http4s-doobie](https://github.com/jaspervz/todo-http4s-doobie) - A sample project of a microservice using http4s, doobie, and circe.
 * [eligosource/eventsourced-example](https://github.com/eligosource/eventsourced-example) - A Scala web application demonstrating event-sourcing best practices
 * [miciek/grokkingfp-examples](https://github.com/miciek/grokkingfp-examples) - All examples and exercises from the Grokking Functional Programming book
 * [lamdor/scala-koans](https://github.com/lamdor/scala-koans) - The Scala Koans
 * [ReactivePlatform/Pragmatic-Scala](https://github.com/ReactivePlatform/Pragmatic-Scala) - Pragmatic Scala 中文版——《Scala实用指南》代码清单（包含 SBT 版本（切到sbt分支））
 * [pbassiner/sbt-multi-project-example](https://github.com/pbassiner/sbt-multi-project-example) - sbt multi-project example
-* [mariussoutier/PlayBasics](https://github.com/mariussoutier/PlayBasics) - Example code for my tutorial series about Play Framework 2.x
 * [sjrd/scala-js-example-app](https://github.com/sjrd/scala-js-example-app) - Example application built with Scala.js *(archived)*
+* [mariussoutier/PlayBasics](https://github.com/mariussoutier/PlayBasics) - Example code for my tutorial series about Play Framework 2.x
 * [scala-exercises/exercises-scalatutorial](https://github.com/scala-exercises/exercises-scalatutorial) - Exercises for the "Functional Programming Principles in Scala", part of the FP in Scala specialized program by EPFL.
 * [scala-exercises/exercises-stdlib](https://github.com/scala-exercises/exercises-stdlib) - Scala Exercises' lessons for the standard library
 * [scala/scala-seed.g8](https://github.com/scala/scala-seed.g8) - Giter8 template for a simple hello world app in Scala.
@@ -175,7 +175,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [Sergey80/scala-samples](https://github.com/Sergey80/scala-samples) - There are pieces of scala code that explain Scala syntax and related things - like what you can do with all this
 * [MasseGuillaume/ScalaKata](https://github.com/MasseGuillaume/ScalaKata) - Moved
 * [nraychaudhuri/scalainaction](https://github.com/nraychaudhuri/scalainaction) - Code examples from scala in action book
-* [potigol/beecrowd](https://github.com/potigol/beecrowd) - 800+ Soluções de Problemas do Beecrowd usando a Linguagem Potigol
+* [potigol/beecrowd](https://github.com/potigol/beecrowd) - Soluções de Problemas da Beecrowd usando a Linguagem Potigol
 * [vmunier/akka-http-scalajs.g8](https://github.com/vmunier/akka-http-scalajs.g8) - Giter8 template to get started with Akka HTTP and Scala.js.
 * [debasishg/frdomain-extras](https://github.com/debasishg/frdomain-extras) - Additional accompaniment to Functional and Reactive Domain Modeling
 * [jsuereth/scala-in-depth-source](https://github.com/jsuereth/scala-in-depth-source) - The source code for the Scala In Depth book.
@@ -332,8 +332,8 @@ A curated list of awesome Scala frameworks, libraries and software.
 
 * [playframework/playframework](https://github.com/playframework/playframework) - The Community Maintained High Velocity Web Framework For Java and Scala.
 * [scalatra/scalatra](https://github.com/scalatra/scalatra) - Tiny Scala high-performance, async web framework, inspired by Sinatra
-* [lagom/lagom](https://github.com/lagom/lagom) - Reactive Microservices for the JVM
 * [http4s/http4s](https://github.com/http4s/http4s) - A minimal, idiomatic Scala interface for HTTP
+* [lagom/lagom](https://github.com/lagom/lagom) - Reactive Microservices for the JVM
 * [spray/spray](https://github.com/spray/spray) - A suite of scala libraries for building and consuming RESTful web services on top of Akka: lightweight, asynchronous, non-blocking, actor-based, testable *(archived)*
 * [twitter/finatra](https://github.com/twitter/finatra) - Fast, testable, Scala services built on TwitterServer and Finagle
 * [finagle/finch](https://github.com/finagle/finch) - Scala combinator library for building Finagle HTTP services
@@ -370,8 +370,8 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [slack-scala-client/slack-scala-client](https://github.com/slack-scala-client/slack-scala-client) - A scala library for interacting with the slack api and real time messaging interface
 * [pepegar/hammock](https://github.com/pepegar/hammock) - Purely functional HTTP client
 * [finagle/featherbed](https://github.com/finagle/featherbed) - Asynchronous Scala HTTP client using Finagle, Shapeless and Cats
-* [eed3si9n/gigahorse](https://github.com/eed3si9n/gigahorse) - Gigahorse is an HTTP client for Scala with multiple backend support.
 * [hmil/RosHTTP](https://github.com/hmil/RosHTTP) - Unified Scala.js + Scala HTTP client API
+* [eed3si9n/gigahorse](https://github.com/eed3si9n/gigahorse) - Gigahorse is an HTTP client for Scala with multiple backend support.
 
 ### API and GraphQL
 
@@ -463,9 +463,9 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [scanamo/scanamo](https://github.com/scanamo/scanamo) - Simpler DynamoDB access for Scala
 * [scalikejdbc/scalikejdbc-async](https://github.com/scalikejdbc/scalikejdbc-async) - ScalikeJDBC Extension: Non-blocking APIs in the JDBC way
 * [akka/akka-persistence-jdbc](https://github.com/akka/akka-persistence-jdbc) - Asynchronously writes journal and snapshot entries to configured JDBC databases so that Akka Actors can recover state
+* [AugustNagro/magnum](https://github.com/AugustNagro/magnum) - A 'new look' for database access in Scala
 * [fwbrasil/activate](https://github.com/fwbrasil/activate) - Abandoned: Pluggable persistence in Scala
 * [jonifreeman/sqltyped](https://github.com/jonifreeman/sqltyped) - Embedding SQL as an external DSL into Scala
-* [AugustNagro/magnum](https://github.com/AugustNagro/magnum) - A 'new look' for database access in Scala
 * [mongodb/mongo-scala-driver](https://github.com/mongodb/mongo-scala-driver) - Former repository of MongoDB Scala driver. Official Scala driver can now be found here: https://github.com/mongodb/mongo-java-driver *(archived)*
 * [hbase-rdd/hbase-rdd](https://github.com/hbase-rdd/hbase-rdd) - Spark RDD to read, write and delete from HBase
 * [com-lihaoyi/scalasql](https://github.com/com-lihaoyi/scalasql) - Scala ORM to query SQL databases from Scala via concise, type-safe, and familiar case classes and collection operations. Connects to Postgres, MySql, H2, and Sqlite out of the box
@@ -482,8 +482,8 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [underscoreio/slickless](https://github.com/underscoreio/slickless) - Support for shapeless HLists/Generics in Slick.
 * [gaelrenoux/tranzactio](https://github.com/gaelrenoux/tranzactio) - ZIO wrapper around Doobie and Anorm.
 * [mybatis/scala](https://github.com/mybatis/scala) - The Scala version of MyBatis SQL Mapper
-* [Livestream/scredis](https://github.com/Livestream/scredis) - Non-blocking, ultra-fast Scala Redis client built on top of Akka IO, used in production at Livestream
 * [bwmcadams/hammersmith](https://github.com/bwmcadams/hammersmith) - Pure asynchronous MongoDB Driver for Scala.
+* [Livestream/scredis](https://github.com/Livestream/scredis) - Non-blocking, ultra-fast Scala Redis client built on top of Akka IO, used in production at Livestream
 * [schemasafe/troy](https://github.com/schemasafe/troy) - Type-safe and Schema-safe Scala wrapper for Cassandra driver
 * [acrosa/scala-redis](https://github.com/acrosa/scala-redis) - A scala library for connecting to a redis server, or a cluster of redis nodes using consistent hashing on the client side.
 * [scredis/scredis](https://github.com/scredis/scredis) - Non-blocking, ultra-fast Scala Redis client built on top of Akka IO.
@@ -493,12 +493,12 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [AnormCypher/AnormCypher](https://github.com/AnormCypher/AnormCypher) - Neo4j Scala library based on Anorm in the Play Framework
 * [Kirill5k/mongo4cats](https://github.com/Kirill5k/mongo4cats) - MongoDB Java client wrapper for Cats Effect & FS2 and ZIO
 * [nafg/slick-migration-api](https://github.com/nafg/slick-migration-api) - Schema manipulation dialects and DSL for Slick
-* [paulgoldbaum/scala-influxdb-client](https://github.com/paulgoldbaum/scala-influxdb-client) - Asynchronous InfluxDB client for Scala
 * [gonmarques/slick-repo](https://github.com/gonmarques/slick-repo) - CRUD Repositories for Slick based persistence Scala projects.
+* [paulgoldbaum/scala-influxdb-client](https://github.com/paulgoldbaum/scala-influxdb-client) - Asynchronous InfluxDB client for Scala
 * [crobox/clickhouse-scala-client](https://github.com/crobox/clickhouse-scala-client) - Clickhouse Scala Client with Reactive Streams support
 * [ing-bank/scruid](https://github.com/ing-bank/scruid) - Scala + Druid: Scruid. A library that allows you to compose queries in Scala, and parse the result back into typesafe classes.
-* [okumin/akka-persistence-sql-async](https://github.com/okumin/akka-persistence-sql-async) - A journal and snapshot store plugin for akka-persistence using RDBMS.
 * [gideondk/Raiku](https://github.com/gideondk/Raiku) - A non-blocking - Akka IO driven - Riak client for Scala with a cute DSL
+* [okumin/akka-persistence-sql-async](https://github.com/okumin/akka-persistence-sql-async) - A journal and snapshot store plugin for akka-persistence using RDBMS.
 * [typr-dev/typr](https://github.com/typr-dev/typr) - Seal Your System's Boundaries
 * [outworkers/morpheus](https://github.com/outworkers/morpheus) - Reactive type-safe Scala driver for SQL databases
 * [longevityframework/longevity](https://github.com/longevityframework/longevity) - A Persistence Framework for Scala and NoSQL
@@ -545,16 +545,16 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [spotify/magnolify](https://github.com/spotify/magnolify) - A collection of Magnolia add-on modules
 * [folone/poi.scala](https://github.com/folone/poi.scala) - Scala library for creating and manipulating Excel documents
 * [sentenza/PureCSV](https://github.com/sentenza/PureCSV) - A type-safe and boilerplate-free CSV library for Scala *(archived)*
-* [djspiewak/anti-xml](https://github.com/djspiewak/anti-xml) - The scala.xml library has some very annoying issues. Time for a clean-room replacement! *(archived)*
 * [zio/zio-schema](https://github.com/zio/zio-schema) - Compositional, type-safe schema definitions, which enable auto-derivation of codecs and migrations.
+* [djspiewak/anti-xml](https://github.com/djspiewak/anti-xml) - The scala.xml library has some very annoying issues. Time for a clean-room replacement! *(archived)*
 * [gnieh/fs2-data](https://github.com/gnieh/fs2-data) - streaming data parsing and transformation library
 * [zio/zio-blocks](https://github.com/zio/zio-blocks) - Powerful, joyful building blocks for modern cloud-native applications.
 * [andyglow/scala-jsonschema](https://github.com/andyglow/scala-jsonschema) - Scala JSON Schema
 * [circe/circe-derivation](https://github.com/circe/circe-derivation) - Fast type class instance derivation for Circe
 * [tethys-json/tethys](https://github.com/tethys-json/tethys) - AST free JSON library for Scala
 * [gzoller/ScalaJack](https://github.com/gzoller/ScalaJack) - Fast JSON parser/generator for Scala
-* [scala-jsonapi/scala-jsonapi](https://github.com/scala-jsonapi/scala-jsonapi) - Scala support library for integrating the JSON API spec with Spray, Play! or Circe
 * [nuttycom/xenomorph](https://github.com/nuttycom/xenomorph) - Scala library for free applicative schemas capable of parsing/rendering sums-of-products data structures.
+* [scala-jsonapi/scala-jsonapi](https://github.com/scala-jsonapi/scala-jsonapi) - Scala support library for integrating the JSON API spec with Spray, Play! or Circe
 * [jcazevedo/moultingyaml](https://github.com/jcazevedo/moultingyaml) - Scala wrapper for SnakeYAML
 * [btlines/pbdirect](https://github.com/btlines/pbdirect) - Read/Write Scala objects directly to Protobuf with no .proto file definitions
 
@@ -663,15 +663,15 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [sparkling-graph/sparkling-graph](https://github.com/sparkling-graph/sparkling-graph) - SparklingGraph provides easy to use set of features that will give you ability to proces large scala graphs using Spark and GraphX.
 * [ElAlev/Wayeb](https://github.com/ElAlev/Wayeb) - Wayeb is a Complex Event Processing and Forecasting (CEP/F) engine written in Scala.
 * [coral-streaming/coral](https://github.com/coral-streaming/coral) - Coral is a real-time analytics and data science platform. It transforms streaming events and extract patterns from data via RESTful APIs. Built on Scala, Akka, Cassandra and Spray. *(archived)*
-* [51zero/eel-sdk](https://github.com/51zero/eel-sdk) - Big Data Toolkit for the JVM
 * [scala-chart/scala-chart](https://github.com/scala-chart/scala-chart) - Scala Chart Library
+* [51zero/eel-sdk](https://github.com/51zero/eel-sdk) - Big Data Toolkit for the JVM
 * [marklister/product-collections](https://github.com/marklister/product-collections) - A very simple, strongly typed, scala framework for tabular data. A collection of tuples. A strongly typed scala csv reader and writer. A lightweight idiomatic dataframe / datatable alternative.
 * [VirtusLab/iskra](https://github.com/VirtusLab/iskra) - Typesafe wrapper for Apache Spark DataFrame API
 * [bokeh/bokeh-scala](https://github.com/bokeh/bokeh-scala) - Scala bindings for Bokeh plotting library *(archived)*
 * [yahoo/maha](https://github.com/yahoo/maha) - A framework for rapid reporting API development; with out of the box support for high cardinality dimension lookups with druid.
 * [twitter/tormenta](https://github.com/twitter/tormenta) - Scala extensions for Storm
-* [smart-data-lake/smart-data-lake](https://github.com/smart-data-lake/smart-data-lake) - Smart Automation Tool for building modern Data Lakes and Data Pipelines
 * [MemVerge/splash](https://github.com/MemVerge/splash) - Splash, a flexible Spark shuffle manager that supports user-defined storage backends for shuffle data storage and exchange
+* [smart-data-lake/smart-data-lake](https://github.com/smart-data-lake/smart-data-lake) - Smart Automation Tool for building modern Data Lakes and Data Pipelines
 * [xxxnell/flex](https://github.com/xxxnell/flex) - Probabilistic deep learning for data streams.
 * [sameersingh/scalaplot](https://github.com/sameersingh/scalaplot) - Library to plot graphs using a scala frontend, and various backends such as gnuplot, jfreegraph, matplotlib, etc.
 * [chitralverma/scala-polars](https://github.com/chitralverma/scala-polars) - Polars for Scala & Java projects!
@@ -701,7 +701,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 ### Distributed Systems
 
 * [ACINQ/eclair](https://github.com/ACINQ/eclair) - A scala implementation of the Lightning Network.
-* [wavesplatform/Waves](https://github.com/wavesplatform/Waves) - ⛓️ Reference Waves Blockchain Node (client) implementation on Scala
+* [wavesplatform/Waves](https://github.com/wavesplatform/Waves) - Reference Waves Blockchain Node (client) implementation on Scala
 * [eligosource/eventsourced](https://github.com/eligosource/eventsourced) - A library for building reliable, scalable and distributed event-sourced applications in Scala
 * [hyperledger-labs/Scorex](https://github.com/hyperledger-labs/Scorex) - Scorex 2.0 Core *(archived)*
 * [devsisters/shardcake](https://github.com/devsisters/shardcake) - Sharding and location transparency for Scala
@@ -710,7 +710,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [fun-cqrs/fun-cqrs](https://github.com/fun-cqrs/fun-cqrs) - Fun.CQRS is a Scala CQRS/ES framework. It provides the basic blocks to build event driven aggregates with Event Sourcing.
 * [notxcain/aecor](https://github.com/notxcain/aecor) - Pure functional event sourcing runtime
 * [khipu-io/khipu](https://github.com/khipu-io/khipu) - An enterprise blockchain platform based on Ethereum
-* [fthomas/crjdt](https://github.com/fthomas/crjdt) - A conflict-free replicated JSON datatype (CRDT) in Scala
+* [fthomas/crjdt](https://github.com/fthomas/crjdt) - A conflict-free replicated JSON datatype (CRDT) in Scala *(archived)*
 * [velvia/ScalaStorm](https://github.com/velvia/ScalaStorm) - Harness the power and elegance of Scala with nathanmarz's Storm real-time system
 * [input-output-hk/mantis](https://github.com/input-output-hk/mantis) - A Scala based client for Ethereum-like Blockchains.
 * [VladKopanev/zio-saga](https://github.com/VladKopanev/zio-saga) - Purely Functional Transaction Management In Scala With ZIO *(archived)*
@@ -733,7 +733,6 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [seratch/AWScala](https://github.com/seratch/AWScala) - Using AWS SDK on the Scala REPL *(archived)*
 * [getnelson/nelson](https://github.com/getnelson/nelson) - Automated, multi-region container deployment
 * [doriordan/skuber](https://github.com/doriordan/skuber) - A Scala Kubernetes client library
-* [Bayer-Group/cloudformation-template-generator](https://github.com/Bayer-Group/cloudformation-template-generator) - A type-safe Scala DSL for generating CloudFormation templates
 * [Tapad/sbt-docker-compose](https://github.com/Tapad/sbt-docker-compose) - Integrates Docker Compose functionality into sbt (archived as unmaintained) *(archived)*
 * [VirtusLab/besom](https://github.com/VirtusLab/besom) - Besom - a Pulumi SDK for Scala. Also, incidentally, a broom made of twigs tied round a stick. Brooms and besoms are used for protection, to ward off evil spirits, and cleansing of ritual spaces.
 * [sbt-jib/sbt-jib](https://github.com/sbt-jib/sbt-jib) - sbt version of sbt jib: https://github.com/GoogleContainerTools/jib
@@ -745,6 +744,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [heroku/heroku-sbt-plugin](https://github.com/heroku/heroku-sbt-plugin) - An sbt plugin for deploying Heroku Scala applications *(archived)*
 * [quaich-project/quaich](https://github.com/quaich-project/quaich) - Scala Serverless Microframework for AWS Lambda, inspired by Amazon's Chalice (https://github.com/awslabs/chalice)
 * [Orkestra-Tech/orkestra](https://github.com/Orkestra-Tech/orkestra) - Functional DevOps with Scala and Kubernetes
+* [Bayer-Group/cloudformation-template-generator](https://github.com/Bayer-Group/cloudformation-template-generator) - A type-safe Scala DSL for generating CloudFormation templates
 
 ### Monitoring and Observability
 
@@ -763,8 +763,8 @@ A curated list of awesome Scala frameworks, libraries and software.
 
 ### Terminal and Console UI
 
-* [marconilanna/REPLesent](https://github.com/marconilanna/REPLesent) - A neat little tool to build presentations using the Scala REPL
 * [mattlianje/layoutz](https://github.com/mattlianje/layoutz) - Simple, beautiful CLI output
+* [marconilanna/REPLesent](https://github.com/marconilanna/REPLesent) - A neat little tool to build presentations using the Scala REPL
 * [oyvindberg/jatatui](https://github.com/oyvindberg/jatatui) - A Java port of ratatui — build rich terminal UIs from Java
 * [Tenchi2xh/Scurses](https://github.com/Tenchi2xh/Scurses) - Scurses, terminal drawing API for Scala, and Onions, a Scurses framework for easy terminal UI
 * [com-lihaoyi/fansi](https://github.com/com-lihaoyi/fansi) - Scala/Scala.js library for manipulating Fancy Ansi colored strings
@@ -901,8 +901,8 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [alexarchambault/scalacheck-shapeless](https://github.com/alexarchambault/scalacheck-shapeless) - Generation of arbitrary case classes / ADTs instances with scalacheck and shapeless
 * [agourlay/cornichon](https://github.com/agourlay/cornichon) - Testing tool in Scala for HTTP JSON API
 * [stryker-mutator/stryker4s](https://github.com/stryker-mutator/stryker4s) - Mutation testing for Scala
-* [typelevel/cats-effect-testing](https://github.com/typelevel/cats-effect-testing) - Integration between cats-effect and test frameworks
 * [japgolly/nyaya](https://github.com/japgolly/nyaya) - Random Data Generation and/or Property Testing in Scala & Scala.JS.
+* [typelevel/cats-effect-testing](https://github.com/typelevel/cats-effect-testing) - Integration between cats-effect and test frameworks
 * [pniederw/expecty](https://github.com/pniederw/expecty) - Power assertions (as known from Groovy and Spock) for the Scala language.
 * [DanielaSfregola/random-data-generator](https://github.com/DanielaSfregola/random-data-generator) - Random generator of test data in Scala based on Scalacheck and Shapeless
 * [sbt-doctest/sbt-doctest](https://github.com/sbt-doctest/sbt-doctest) - Doctest for scala
@@ -921,8 +921,6 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [playframework/scalatestplus-play](https://github.com/playframework/scalatestplus-play) - ScalaTest + Play
 * [mgonto/factory_pal](https://github.com/mgonto/factory_pal) - A Scala framework for creating objects as test data. Say no to Mocks
 * [scoverage/sbt-coveralls](https://github.com/scoverage/sbt-coveralls) - sbt-plugin to upload sbt-scoverage reports to coveralls
-* [ca-archived/aeromock](https://github.com/ca-archived/aeromock) - Lightweight mock web application server
-* [CyberAgent/aeromock](https://github.com/CyberAgent/aeromock) - Lightweight mock web application server
 
 ## Utilities
 
@@ -979,7 +977,6 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [com-lihaoyi/PPrint](https://github.com/com-lihaoyi/PPrint) - Pretty-printing value, types and type-signatures in Scala
 * [j-mie6/parsley](https://github.com/j-mie6/parsley) - A fast and modern parser combinator library for Scala
 * [spray/twirl](https://github.com/spray/twirl) - The Play framework Scala template engine, stand-alone and packaged as an SBT plugin
-* [cloudify/sPDF](https://github.com/cloudify/sPDF) - Create PDFs from Scala using plain old HTML and CSS. Uses wkhtmltopdf on the back-end which renders HTML using Webkit.
 * [djspiewak/parseback](https://github.com/djspiewak/parseback) - A Scala implementation of parsing with derivatives
 * [typelevel/paiges](https://github.com/typelevel/paiges) - an implementation of Wadler's a prettier printer
 * [foundweekends/pamflet](https://github.com/foundweekends/pamflet) - a publishing application for short texts
@@ -990,6 +987,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [sparsetech/pine](https://github.com/sparsetech/pine) - Functional HTML5 and XML library for the Scala platform
 * [ua-parser/uap-scala](https://github.com/ua-parser/uap-scala) - Scala port of ua-parser
 * [tristanjuricek/knockoff](https://github.com/tristanjuricek/knockoff) - A Markdown parser + object model in scala
+* [cloudify/sPDF](https://github.com/cloudify/sPDF) - Create PDFs from Scala using plain old HTML and CSS. Uses wkhtmltopdf on the back-end which renders HTML using Webkit.
 * [propensive/contextual](https://github.com/propensive/contextual) - Statically-checked string interpolation in Scala
 * [propensive/kaleidoscope](https://github.com/propensive/kaleidoscope) - Statically-checked inline matching on regular expressions in Scala
 
@@ -1010,7 +1008,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [nscala-time/nscala-time](https://github.com/nscala-time/nscala-time) - A new Scala wrapper for Joda Time based on scala-time
 * [jorgeortiz85/scala-time](https://github.com/jorgeortiz85/scala-time) - A Scala wrapper for Joda Time
 * [PagerDuty/scheduler](https://github.com/PagerDuty/scheduler) - A Scala library for scheduling arbitrary code to run at an arbitrary time. *(archived)*
-* [fthomas/fs2-cron](https://github.com/fthomas/fs2-cron) - FS2 streams based on cron expressions
+* [fthomas/fs2-cron](https://github.com/fthomas/fs2-cron) - migrated to Codeberg *(archived)*
 * [alonsodomin/cron4s](https://github.com/alonsodomin/cron4s) - Cross-platform CRON expression parsing for Scala
 * [maxcellent/lamma](https://github.com/maxcellent/lamma) - Lamma schedule generator for Scala is a professional schedule generation library for periodic schedules like fixed income coupon payment, equity deravitive fixing date generation etc.
 * [scala-js/scala-js-java-time](https://github.com/scala-js/scala-js-java-time) - Scala.js implementation for java.time in JDK8
@@ -1043,11 +1041,11 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [atnos-org/eff](https://github.com/atnos-org/eff) - Eff monad for cats - https://atnos-org.github.io/eff
 * [scala-graph/scala-graph](https://github.com/scala-graph/scala-graph) - Graph for Scala is intended to provide basic graph functionality seamlessly fitting into the Scala Collection Library. Like the well known members of scala.collection, Graph for Scala is an in-memory graph library aiming at editing and traversing graphs, finding cycles etc. in a user-friendly way.
 * [scalapy/scalapy](https://github.com/scalapy/scalapy) - Use the world of Python from the comfort of Scala!
-* [typelevel/cats-collections](https://github.com/typelevel/cats-collections) - Data structures for pure functional programming in Scala
 * [Iltotore/iron](https://github.com/Iltotore/iron) - Strong type constraints for Scala
+* [typelevel/cats-collections](https://github.com/typelevel/cats-collections) - Data structures for pure functional programming in Scala
 * [com-lihaoyi/sourcecode](https://github.com/com-lihaoyi/sourcecode) - Scala library providing "source" metadata to your program, similar to Python's __name__, C++'s __LINE__ or Ruby's __FILE__.
-* [jsuereth/scala-arm](https://github.com/jsuereth/scala-arm) - This project aims to be the Scala Incubator project for Automatic-Resource-Management in the scala library
 * [estatico/scala-newtype](https://github.com/estatico/scala-newtype) - NewTypes for Scala with no runtime overhead
+* [jsuereth/scala-arm](https://github.com/jsuereth/scala-arm) - This project aims to be the Scala Incubator project for Automatic-Resource-Management in the scala library
 * [wix-incubator/accord](https://github.com/wix-incubator/accord) - Accord: A sane validation library for Scala
 * [xebia-functional/fetch](https://github.com/xebia-functional/fetch) - Simple & Efficient data access for Scala and Scala.js
 * [zio/zio-prelude](https://github.com/zio/zio-prelude) - A lightweight, distinctly Scala take on functional abstractions, with tight ZIO integration
@@ -1063,8 +1061,8 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [scaldi/scaldi](https://github.com/scaldi/scaldi) - Lightweight Scala Dependency Injection Library
 * [monadless/monadless](https://github.com/monadless/monadless) - Syntactic sugar for monad composition in Scala
 * [non/debox](https://github.com/non/debox) - Fast, deboxed, specialized data structures for Scala
-* [kailuowang/henkan](https://github.com/kailuowang/henkan) - A small library for converting between case classes.
 * [kitlangton/neotype](https://github.com/kitlangton/neotype) - A friendly newtype library for Scala 3
+* [kailuowang/henkan](https://github.com/kailuowang/henkan) - A small library for converting between case classes.
 * [ThoughtWorksInc/Dsl.scala](https://github.com/ThoughtWorksInc/Dsl.scala) - A framework to create embedded Domain-Specific Languages in Scala
 * [ThoughtWorksInc/each](https://github.com/ThoughtWorksInc/each) - A macro library that converts native imperative syntax to scalaz's monadic expressions
 * [zalando/grafter](https://github.com/zalando/grafter) - Grafter is a library to configure and wire Scala applications *(archived)*
@@ -1081,23 +1079,23 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [pelotom/effectful](https://github.com/pelotom/effectful) - A syntax for type-safe effectful computations in Scala
 * [fwbrasil/bond](https://github.com/fwbrasil/bond) - Type-level validation for Scala
 * [oleg-py/meow-mtl](https://github.com/oleg-py/meow-mtl) - Next Level MTL for Scala
-* [pathikrit/sauron](https://github.com/pathikrit/sauron) - Yet another Scala lens macro
 * [kubuszok/hearth](https://github.com/kubuszok/hearth) - The first Scala macros' standard library
+* [pathikrit/sauron](https://github.com/pathikrit/sauron) - Yet another Scala lens macro
 * [fthomas/singleton-ops](https://github.com/fthomas/singleton-ops) - Operations for primitive and String singleton types *(archived)*
 * [scala-records/scala-records](https://github.com/scala-records/scala-records) - Labeled records for Scala based on structural refinement types and macros.
-* [theiterators/kebs](https://github.com/theiterators/kebs) - Scala library to eliminate boilerplate
+* [theiterators/kebs](https://github.com/theiterators/kebs) - Derives JSON codecs, database mappings and HTTP parameter readers for your own Scala types at compile time.
 * [zio/izumi-reflect](https://github.com/zio/izumi-reflect) - TypeTag without scala-reflect. Supports Scala 2 and Scala 3.
 * [dwickern/scala-nameof](https://github.com/dwickern/scala-nameof) - Get the name of an variable, function, class member, or type as a string--at compile-time!
 * [krzemin/octopus](https://github.com/krzemin/octopus) - Scala library for boilerplate-free validation
 * [stripe/dagon](https://github.com/stripe/dagon) - Tools for rewriting and optimizing DAGs (directed-acyclic graphs) in Scala
-* [davenverse/fuuid](https://github.com/davenverse/fuuid) - Functional UUID's for Scala
 * [b-studios/scala-effekt](https://github.com/b-studios/scala-effekt) - Extensible algebraic effects with handlers
+* [davenverse/fuuid](https://github.com/davenverse/fuuid) - Functional UUID's for Scala
 * [yaes-io/yaes](https://github.com/yaes-io/yaes) - A direct-style effect system in Scala 3 that tracks effects using context parameters
 * [heathermiller/spores](https://github.com/heathermiller/spores) - Scala Spores, safe mobile closures.
 * [softwaremill/scala-common](https://github.com/softwaremill/scala-common) - Tiny independent libraries with a single purpose, often a single class *(archived)*
 * [typelevel/spotted-leopards](https://github.com/typelevel/spotted-leopards) - Proof of concept for a cats-like library built using Dotty features
-* [propensive/soundness](https://github.com/propensive/soundness) - A platform of libraries for Scala 3
 * [scala-interop/slinc](https://github.com/scala-interop/slinc) - Scala <-> C interop
+* [propensive/soundness](https://github.com/propensive/soundness) - A platform of libraries for Scala 3
 * [lloydmeta/diesel](https://github.com/lloydmeta/diesel) - Boilerplate-free, zero-overhead Tagless Final / typed-final / Finally Tagless DSLs in Scala
 * [Thangiee/Freasy-Monad](https://github.com/Thangiee/Freasy-Monad) - Easy way to create Free Monad using Scala macros with first-class Intellij support.
 * [scala/scala-collection-contrib](https://github.com/scala/scala-collection-contrib) - community-contributed additions to the Scala 2.13 collections
@@ -1178,10 +1176,10 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [lw-lin/CoolplaySpark](https://github.com/lw-lin/CoolplaySpark) - 酷玩 Spark: Spark 源代码解析、Spark 类库等
 * [twitter-archive/flockdb](https://github.com/twitter-archive/flockdb) - A distributed, fault-tolerant graph database *(archived)*
 * [databricks/Spark-The-Definitive-Guide](https://github.com/databricks/Spark-The-Definitive-Guide) - Spark: The Definitive Guide's Code Repository
+* [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) - Steam Play for macOS
 * [twitter-archive/kestrel](https://github.com/twitter-archive/kestrel) - simple, distributed message queue system (inactive) *(archived)*
 * [aditya-grover/node2vec](https://github.com/aditya-grover/node2vec)
 * [ucb-bar/chipyard](https://github.com/ucb-bar/chipyard) - An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more
-* [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) - Steam Play for macOS
 * [apache/kyuubi](https://github.com/apache/kyuubi) - Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.
 * [twitter-archive/gizzard](https://github.com/twitter-archive/gizzard) - [Archived] A flexible sharding framework for creating eventually-consistent distributed datastores *(archived)*
 * [laurilehmijoki/s3_website](https://github.com/laurilehmijoki/s3_website) - Manage an S3 website: sync, deliver via CloudFront, benefit from advanced S3 website features.
@@ -1194,71 +1192,71 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [Graphcool/graphcool-framework](https://github.com/Graphcool/graphcool-framework) - *(archived)*
 * [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API) - An open source RESTful API platform for banks that supports Open Banking, XS2A, PSD2 and Open Finance through access to accounts, transactions, counterparties, payments, entitlements and metadata - plus a host of internal banking and management APIs.
 * [apache/gluten](https://github.com/apache/gluten) - Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.
+* [ucb-bar/gemmini](https://github.com/ucb-bar/gemmini) - Berkeley's Spatial Array Generator
 * [twitter/twitter-server](https://github.com/twitter/twitter-server) - Twitter-Server defines a template from which services at Twitter are built
 * [OSCPU/NutShell](https://github.com/OSCPU/NutShell) - RISC-V SoC designed by students in UCAS
 * [holdenk/spark-testing-base](https://github.com/holdenk/spark-testing-base) - Base classes to use when writing tests with Spark
-* [ucb-bar/gemmini](https://github.com/ucb-bar/gemmini) - Berkeley's Spatial Array Generator
 * [sryza/aas](https://github.com/sryza/aas) - Code to accompany Advanced Analytics with Spark from O'Reilly Media
 * [GravityLabs/goose](https://github.com/GravityLabs/goose) - Html Content / Article Extractor in Scala - open sourced from Gravity Labs *(archived)*
-* [smallnest/C1000K-Servers](https://github.com/smallnest/C1000K-Servers) - :zap: High performance websocket servers implemented by Spray-can, Netty, undertow, jetty, Vert.x, Grizzly, node.js and Go. It supports 1,200,000 active websocket connections *(archived)*
 * [locationtech/geomesa](https://github.com/locationtech/geomesa) - GeoMesa is a suite of tools for working with big geo-spatial data in a distributed fashion.
+* [smallnest/C1000K-Servers](https://github.com/smallnest/C1000K-Servers) - :zap: High performance websocket servers implemented by Spray-can, Netty, undertow, jetty, Vert.x, Grizzly, node.js and Go. It supports 1,200,000 active websocket connections *(archived)*
 * [guardian/grid](https://github.com/guardian/grid) - The Guardian’s image management system
 * [paypal/squbs](https://github.com/paypal/squbs) - Akka Streams & Akka HTTP for Large-Scale Production Deployments
 * [databricks/LearningSparkV2](https://github.com/databricks/LearningSparkV2) - This is the github repo for Learning Spark: Lightning-Fast Data Analytics [2nd Edition]
 * [locationtech/geotrellis](https://github.com/locationtech/geotrellis) - GeoTrellis is a geographic data processing engine for high performance applications.
 * [tensorflow/ecosystem](https://github.com/tensorflow/ecosystem) - Integration of TensorFlow with other open-source frameworks *(archived)*
 * [akka/akka-http](https://github.com/akka/akka-http) - The Streaming-first HTTP server/module of Akka
-* [twitter-archive/iago](https://github.com/twitter-archive/iago) - A load generator, built for engineers *(archived)*
 * [apache/datafusion-comet](https://github.com/apache/datafusion-comet) - Apache DataFusion Comet Spark Accelerator
+* [twitter-archive/iago](https://github.com/twitter-archive/iago) - A load generator, built for engineers *(archived)*
 * [rikvdkleij/intellij-haskell](https://github.com/rikvdkleij/intellij-haskell) - IntelliJ plugin for Haskell *(archived)*
-* [graphframes/graphframes](https://github.com/graphframes/graphframes) - GraphFrames is a package for Apache Spark which provides DataFrame-based Graphs
-* [sryza/spark-timeseries](https://github.com/sryza/spark-timeseries) - A library for time series analysis on Apache Spark
-* [NetLogo/NetLogo](https://github.com/NetLogo/NetLogo) - turtles, patches, and links for kids, teachers, and scientists
-* [jaliss/securesocial](https://github.com/jaliss/securesocial) - A module that provides OAuth, OAuth2 and OpenID authentication for Play Framework applications
 * [twosigma/flint](https://github.com/twosigma/flint) - A Time Series Library for Apache Spark
+* [graphframes/graphframes](https://github.com/graphframes/graphframes) - GraphFrames is a package for Apache Spark which provides DataFrame-based Graphs
+* [NetLogo/NetLogo](https://github.com/NetLogo/NetLogo) - turtles, patches, and links for kids, teachers, and scientists
+* [sryza/spark-timeseries](https://github.com/sryza/spark-timeseries) - A library for time series analysis on Apache Spark
+* [jaliss/securesocial](https://github.com/jaliss/securesocial) - A module that provides OAuth, OAuth2 and OpenID authentication for Play Framework applications
 * [killrweather/killrweather](https://github.com/killrweather/killrweather) - KillrWeather is a reference application (work in progress) showing how to easily integrate streaming and batch data processing with Apache Spark Streaming, Apache Cassandra, Apache Kafka and Akka for fast, streaming computations on time series data in asynchronous event-driven environments.
 * [apache/griffin](https://github.com/apache/griffin) - Mirror of Apache griffin *(archived)*
 * [sifive/freedom](https://github.com/sifive/freedom) - Source files for SiFive's Freedom platforms *(archived)*
-* [lensesio/stream-reactor](https://github.com/lensesio/stream-reactor) - A collection of Kafka Connect sinks and sources maintained by Lenses.io.
+* [raymondchins/Bridgeplay](https://github.com/raymondchins/Bridgeplay) - Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit
 * [airbnb/chronon](https://github.com/airbnb/chronon) - Chronon is a data platform for serving for AI/ML applications.
-* [mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea) - A simple-build-tool (sbt) plugin/processor for creating IntelliJ IDEA project files
+* [lensesio/stream-reactor](https://github.com/lensesio/stream-reactor) - A collection of Kafka Connect sinks and sources maintained by Lenses.io.
 * [firesim/firesim](https://github.com/firesim/firesim) - FireSim: Fast and Effortless FPGA-accelerated Hardware Simulation with On-Prem and Cloud Flexibility
+* [mpeltonen/sbt-idea](https://github.com/mpeltonen/sbt-idea) - A simple-build-tool (sbt) plugin/processor for creating IntelliJ IDEA project files
 * [databricks/spark-csv](https://github.com/databricks/spark-csv) - CSV Data Source for Apache Spark 1.x *(archived)*
 * [twitter/cassovary](https://github.com/twitter/cassovary) - Cassovary is a simple big graph processing library for the JVM
 * [TIBCOSoftware/snappydata](https://github.com/TIBCOSoftware/snappydata) - Project SnappyData - memory optimized analytics database, based on Apache Spark™ and Apache Geode™. Stream, Transact, Analyze, Predict in one cluster
 * [NVIDIA/cudf-spark](https://github.com/NVIDIA/cudf-spark) - NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs
-* [cloudera/livy](https://github.com/cloudera/livy) - Livy is an open source REST interface for interacting with Apache Spark from anywhere
 * [elipsitz/gamebub](https://github.com/elipsitz/gamebub) - Open-source FPGA retro emulation handheld
+* [cloudera/livy](https://github.com/cloudera/livy) - Livy is an open source REST interface for interacting with Apache Spark from anywhere
 * [amplab/shark](https://github.com/amplab/shark) - Development in Shark has been ended.
 * [THU-DSP-LAB/ventus-gpgpu](https://github.com/THU-DSP-LAB/ventus-gpgpu) - GPGPU processor supporting RISCV-V extension, developed with Chisel HDL
-* [apache/livy](https://github.com/apache/livy) - Apache Livy is an open source REST interface for interacting with Apache Spark from anywhere.
 * [delta-io/delta-sharing](https://github.com/delta-io/delta-sharing) - An open protocol for secure data sharing
+* [apache/livy](https://github.com/apache/livy) - Apache Livy is an open source REST interface for interacting with Apache Spark from anywhere.
 * [sscarduzio/elasticsearch-readonlyrest-plugin](https://github.com/sscarduzio/elasticsearch-readonlyrest-plugin) - Free Elasticsearch security plugin and Kibana security plugin: super-easy Kibana multi-tenancy, Encryption, Authentication, Authorization, Auditing
 * [dbpedia/extraction-framework](https://github.com/dbpedia/extraction-framework) - The software used to extract structured data from Wikipedia
 * [RedisLabs/spark-redis](https://github.com/RedisLabs/spark-redis) - A connector for Spark that allows reading and writing to/from Redis cluster
 * [typelevel/kind-projector](https://github.com/typelevel/kind-projector) - Compiler plugin for making type lambdas (type projections) easier to write
 * [BIDData/BIDMach](https://github.com/BIDData/BIDMach) - CPU and GPU-accelerated Machine Learning Library
-* [twitter/twitter-korean-text](https://github.com/twitter/twitter-korean-text) - Korean tokenizer
 * [pingcap/tispark](https://github.com/pingcap/tispark) - TiSpark is built for running Apache Spark on top of TiDB/TiKV *(archived)*
+* [twitter/twitter-korean-text](https://github.com/twitter/twitter-korean-text) - Korean tokenizer
 * [LucaCanali/sparkMeasure](https://github.com/LucaCanali/sparkMeasure) - This repository contains the development code for sparkMeasure, an Apache Spark performance analysis and troubleshooting library. It simplifies collecting, aggregating, and exporting Spark task/stage metrics, and is designed for practical use by developers and data engineers in interactive analysis, testing, and production monitoring workflows.
-* [raymondchins/Bridgeplay](https://github.com/raymondchins/Bridgeplay) - Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit
 * [XiaoMi/MiNLP](https://github.com/XiaoMi/MiNLP) - XiaoMi Natural Language Processing Toolkits
 * [akka/akka-samples](https://github.com/akka/akka-samples) - Akka Sample Projects *(archived)*
 * [fehmicansaglam/progressed.io](https://github.com/fehmicansaglam/progressed.io) - progressbar microservice *(archived)*
+* [allenai/pdffigures2](https://github.com/allenai/pdffigures2) - Given a scholarly PDF, extract figures, tables, captions, and section titles.
 * [mrpowers-io/spark-daria](https://github.com/mrpowers-io/spark-daria) - Essential Spark extensions and helper methods ✨😲
 * [cloudstateio/cloudstate](https://github.com/cloudstateio/cloudstate) - Distributed State Management for Serverless *(archived)*
-* [allenai/pdffigures2](https://github.com/allenai/pdffigures2) - Given a scholarly PDF, extract figures, tables, captions, and section titles.
 * [dbpedia-spotlight/dbpedia-spotlight](https://github.com/dbpedia-spotlight/dbpedia-spotlight) - DBpedia Spotlight is a tool for automatically annotating mentions of DBpedia resources in text. *(archived)*
 * [ucb-bar/chisel-tutorial](https://github.com/ucb-bar/chisel-tutorial) - chisel tutorial exercises and answers
 * [ucb-bar/riscv-sodor](https://github.com/ucb-bar/riscv-sodor) - educational microarchitectures for risc-v isa
 * [apache/incubator-toree](https://github.com/apache/incubator-toree) - Mirror of Apache Toree (Incubating)
 * [chipsalliance/firrtl](https://github.com/chipsalliance/firrtl) - Flexible Intermediate Representation for RTL *(archived)*
-* [gregdurrett/berkeley-doc-summarizer](https://github.com/gregdurrett/berkeley-doc-summarizer) - The Berkeley Document Summarizer is a learning-based, single-document summarization system that extracts source document content, exploits syntactic information to compress it, and uses coreference constraints to ensure clarity.
 * [RayRoestenburg/akka-in-action](https://github.com/RayRoestenburg/akka-in-action) - Accompanying source code for akka in action
 * [ezhulenev/orderbook-dynamics](https://github.com/ezhulenev/orderbook-dynamics) - Modeling high-frequency limit order book dynamics with support vector machines
+* [gregdurrett/berkeley-doc-summarizer](https://github.com/gregdurrett/berkeley-doc-summarizer) - The Berkeley Document Summarizer is a learning-based, single-document summarization system that extracts source document content, exploits syntactic information to compress it, and uses coreference constraints to ensure clarity.
 * [databricks/tensorframes](https://github.com/databricks/tensorframes) - [DEPRECATED] Tensorflow wrapper for DataFrames on Apache Spark
-* [ruippeixotog/scala-scraper](https://github.com/ruippeixotog/scala-scraper) - A Scala library for scraping content from HTML pages
 * [Normation/rudder](https://github.com/Normation/rudder) - Rudder is a configuration and security automation platform. Manage your Cloud, hybrid or on-premises infrastructure in a simple, scalable and dynamic way.
+* [ruippeixotog/scala-scraper](https://github.com/ruippeixotog/scala-scraper) - A Scala library for scraping content from HTML pages
 * [sbt/sbt-eclipse](https://github.com/sbt/sbt-eclipse) - Plugin for sbt to create Eclipse project definitions
 * [RBMHTechnology/eventuate](https://github.com/RBMHTechnology/eventuate) - Global-scale event sourcing and event collaboration with causal consistency (This project is in maintenance mode. Only critical bugs will be fixed, but there is no more feature development.). *(archived)*
 * [scalafx/scalafx](https://github.com/scalafx/scalafx) - ScalaFX simplifies creation of JavaFX-based user interfaces in Scala
@@ -1273,16 +1271,16 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [twitter/bijection](https://github.com/twitter/bijection) - Reversible conversions between types
 * [scoverage/sbt-scoverage](https://github.com/scoverage/sbt-scoverage) - sbt plugin for scoverage
 * [databricks/reference-apps](https://github.com/databricks/reference-apps) - Spark reference applications
+* [apalache-mc/apalache](https://github.com/apalache-mc/apalache) - APALACHE: symbolic model checker for TLA+ and Quint
 * [softwaremill/codebrag](https://github.com/softwaremill/codebrag) - Your daily code review tool *(archived)*
 * [chandu0101/sri](https://github.com/chandu0101/sri) - Build truly native cross platform (web,ios,android) apps using scalajs and react, react-native
-* [apalache-mc/apalache](https://github.com/apalache-mc/apalache) - APALACHE: symbolic model checker for TLA+ and Quint
-* [ucb-bar/riscv-mini](https://github.com/ucb-bar/riscv-mini) - Simple RISC-V 3-stage Pipeline in Chisel *(archived)*
 * [nixiesearch/nixiesearch](https://github.com/nixiesearch/nixiesearch) - Hybrid search engine, combining best features of text and semantic search worlds
+* [ucb-bar/riscv-mini](https://github.com/ucb-bar/riscv-mini) - Simple RISC-V 3-stage Pipeline in Chisel *(archived)*
 * [CircleCI-Archived/vamp](https://github.com/CircleCI-Archived/vamp) - Vamp - canary releasing and autoscaling for microservice systems *(archived)*
+* [ge0rg/aprsdroid](https://github.com/ge0rg/aprsdroid) - APRSdroid - Geo-Location for Radio Amateurs
 * [amplab/SparkNet](https://github.com/amplab/SparkNet) - Distributed Neural Networks for Spark
 * [databricks/spark-redshift](https://github.com/databricks/spark-redshift) - Redshift data source for Apache Spark
 * [MethodJiao/PkpmSpark](https://github.com/MethodJiao/PkpmSpark) - awesome 三维数据挖掘 数据分析 & 推荐
-* [ge0rg/aprsdroid](https://github.com/ge0rg/aprsdroid) - APRSdroid - Geo-Location for Radio Amateurs
 * [t2v/play2-auth](https://github.com/t2v/play2-auth) - Play2.x Authentication and Authorization module
 * [xubo245/SparkLearning](https://github.com/xubo245/SparkLearning) - Learning Apache spark,including code and data .Most part can run local.
 * [qubole/sparklens](https://github.com/qubole/sparklens) - Qubole Sparklens tool for performance tuning Apache Spark
@@ -1294,28 +1292,28 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [enragedginger/akka-quartz-scheduler](https://github.com/enragedginger/akka-quartz-scheduler) - Quartz Extension and utilities for cron-style scheduling in Akka
 * [sbt/sbt-buildinfo](https://github.com/sbt/sbt-buildinfo) - I know this because build.sbt knows this.
 * [Interana/eventsim](https://github.com/Interana/eventsim) - Event data simulator. Generates a stream of pseudo-random events from a set of users, designed to simulate web traffic.
+* [struppigel/PortEx](https://github.com/struppigel/PortEx) - Java library to analyse Portable Executable files with a special focus on malware analysis and PE malformation robustness
 * [WhatsApp/eqwalizer](https://github.com/WhatsApp/eqwalizer) - A type-checker for Erlang *(archived)*
 * [hortonworks-spark/shc](https://github.com/hortonworks-spark/shc) - The Apache Spark - Apache HBase Connector is a library to support Spark accessing HBase table as external data source or sink.
-* [struppigel/PortEx](https://github.com/struppigel/PortEx) - Java library to analyse Portable Executable files with a special focus on malware analysis and PE malformation robustness
-* [typelevel/kittens](https://github.com/typelevel/kittens) - Automatic type class derivation for Cats
 * [orbeon/orbeon-forms](https://github.com/orbeon/orbeon-forms) - Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.
+* [typelevel/kittens](https://github.com/typelevel/kittens) - Automatic type class derivation for Cats
 * [tofu-tf/tofu](https://github.com/tofu-tf/tofu) - Functional programming toolbox
 * [high-performance-spark/high-performance-spark-examples](https://github.com/high-performance-spark/high-performance-spark-examples) - Examples for High Performance Spark
 * [databricks/spark-avro](https://github.com/databricks/spark-avro) - Avro Data Source for Apache Spark *(archived)*
 * [harsha2010/magellan](https://github.com/harsha2010/magellan) - Geo Spatial Data Analytics on Spark
 * [xebia-functional/macroid](https://github.com/xebia-functional/macroid) - A modular functional UI language for Android *(archived)*
-* [druid-io/tranquility](https://github.com/druid-io/tranquility) - Tranquility helps you send real-time event streams to Druid and handles partitioning, replication, service discovery, and schema rollover, seamlessly and without downtime.
 * [ergoplatform/ergo](https://github.com/ergoplatform/ergo) - Ergo protocol description & reference client implementation
+* [druid-io/tranquility](https://github.com/druid-io/tranquility) - Tranquility helps you send real-time event streams to Druid and handles partitioning, replication, service discovery, and schema rollover, seamlessly and without downtime.
 * [mongodb/casbah](https://github.com/mongodb/casbah) - Casbah is now officially end-of-life (EOL). *(archived)*
 * [databricks/spark-xml](https://github.com/databricks/spark-xml) - XML data source for Spark SQL and DataFrames *(archived)*
 * [stephenmcd/curiodb](https://github.com/stephenmcd/curiodb) - Distributed NoSQL Database
 * [shafiab/HashtagCashtag](https://github.com/shafiab/HashtagCashtag) - My Insight Data Engineering Fellowship project. I implemented a big data processing pipeline based on ​lambda architecture​, that aggregates Twitter and US stock market data for user sentiment analysis using open source tools - ​Apache Kafka ​for data ingestions, Apache Spark ​& ​Spark Streaming ​for batch & real-time processing, ​Apache Cassandra f​ or storage, ​Flask​, ​Bootstrap and ​HighCharts f​ or frontend.
 * [huawei-noah/streamDM](https://github.com/huawei-noah/streamDM) - Stream Data Mining Library for Spark Streaming
 * [Alkaar/resy-booking-bot](https://github.com/Alkaar/resy-booking-bot) - 🔫 Helps to snipe hard to get reservations at restaurants that use resy
+* [effekt-lang/effekt](https://github.com/effekt-lang/effekt) - A language with lexical effect handlers and lightweight effect polymorphism
 * [foursquare/rogue](https://github.com/foursquare/rogue) - MOVED - The project is still under development but this page is deprecated.
 * [salat/salat](https://github.com/salat/salat) - Salat is a simple serialization library for case classes. *(archived)*
 * [topshell-language/topshell](https://github.com/topshell-language/topshell) - TopShell - a purely functional, reactive scripting language
-* [effekt-lang/effekt](https://github.com/effekt-lang/effekt) - A language with lexical effect handlers and lightweight effect polymorphism
 * [amplab/keystone](https://github.com/amplab/keystone) - Simplifying robust end-to-end machine learning on Apache Spark.
 * [dlwh/epic](https://github.com/dlwh/epic) - **Archived** Epic is a high performance statistical parser written in Scala, along with a framework for building complex structured prediction models. *(archived)*
 * [knowitall/openie](https://github.com/knowitall/openie) - Quality information extraction at web scale.
@@ -1327,22 +1325,22 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [lucidworks/spark-solr](https://github.com/lucidworks/spark-solr) - Tools for reading data from Solr as a Spark RDD and indexing objects from Spark into Solr using SolrJ.
 * [play2war/play2-war-plugin](https://github.com/play2war/play2-war-plugin) - WAR Plugin for Play framework 2.x *(archived)*
 * [foursquare/twofishes](https://github.com/foursquare/twofishes) - MOVED - The project is still under development but this page is deprecated.
+* [IRS-Public/fact-graph](https://github.com/IRS-Public/fact-graph) - Fact Graph
 * [librecaptcha/lc-core](https://github.com/librecaptcha/lc-core) - The LibreCaptcha framework, for self-hosted, privacy respecting CAPTCHAs
 * [microsoft/hyperspace](https://github.com/microsoft/hyperspace) - An open source indexing subsystem that brings index-based query acceleration to Apache Spark™ and big data workloads. *(archived)*
 * [mardambey/mypipe](https://github.com/mardambey/mypipe) - MySQL binary log consumer with the ability to act on changed rows and publish changes to different systems with emphasis on Apache Kafka.
-* [IRS-Public/fact-graph](https://github.com/IRS-Public/fact-graph) - Fact Graph
 * [embeddedkafka/embedded-kafka](https://github.com/embeddedkafka/embedded-kafka) - A library that provides an in-memory Kafka instance to run your tests against.
 * [typelevel/log4cats](https://github.com/typelevel/log4cats) - Logging Tools For Interaction with cats-effect
+* [allenai/ScienceWorld](https://github.com/allenai/ScienceWorld) - ScienceWorld is a text-based virtual environment centered around accomplishing tasks from the standardized elementary science curriculum.
 * [mesos/kafka](https://github.com/mesos/kafka) - Apache Kafka on Apache Mesos
 * [spray/spray-template](https://github.com/spray/spray-template) - SBT template project for quickly getting started with spray-server
 * [philwantsfish/shard](https://github.com/philwantsfish/shard) - A command line tool to detect shared passwords
 * [precog/platform](https://github.com/precog/platform) - Advanced Analytics Engine for NoSQL Data *(archived)*
-* [allenai/ScienceWorld](https://github.com/allenai/ScienceWorld) - ScienceWorld is a text-based virtual environment centered around accomplishing tasks from the standardized elementary science curriculum.
 * [pierre94/flink-notes](https://github.com/pierre94/flink-notes) - flink学习笔记
 * [uber-archive/sql-differential-privacy](https://github.com/uber-archive/sql-differential-privacy) - Dataflow analysis & differential privacy for SQL queries. This project is deprecated and not maintained. *(archived)*
+* [ucb-bar/berkeley-hardfloat](https://github.com/ucb-bar/berkeley-hardfloat)
 * [alexklibisz/elastiknn](https://github.com/alexklibisz/elastiknn) - Elasticsearch plugin for nearest neighbor search. Store vectors and run similarity search using exact and approximate algorithms.
 * [databricks/spark-training](https://github.com/databricks/spark-training) - Apache Spark training material *(archived)*
-* [ucb-bar/berkeley-hardfloat](https://github.com/ucb-bar/berkeley-hardfloat)
 * [gtache/intellij-lsp](https://github.com/gtache/intellij-lsp) - Plugin adding Language Server Protocol support for IntelliJ *(archived)*
 * [broadinstitute/pilon](https://github.com/broadinstitute/pilon) - Pilon is an automated genome assembly improvement and variant detection tool
 * [findify/s3mock](https://github.com/findify/s3mock) - Embedded S3 server for easy mocking *(archived)*
@@ -1351,211 +1349,211 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [webjars/webjars](https://github.com/webjars/webjars) - Client-side web libraries packaged into JARs
 * [luochana/News_recommend](https://github.com/luochana/News_recommend) - 基于Spark的新闻推荐系统，包含爬虫项目、web网站以及spark推荐系统
 * [velvia/links](https://github.com/velvia/links) - Just a bunch of useful links
+* [ray-project/raydp](https://github.com/ray-project/raydp) - RayDP provides simple APIs for running Spark on Ray and integrating Spark with AI libraries.
+* [nymanjens/facto](https://github.com/nymanjens/facto) - Family Accounting Tool
 * [earldouglas/sbt-war](https://github.com/earldouglas/sbt-war) - Package and run WAR files from sbt
 * [Netflix/osstracker](https://github.com/Netflix/osstracker) - Github organization OSS metrics collector and metrics dashboard
-* [ray-project/raydp](https://github.com/ray-project/raydp) - RayDP provides simple APIs for running Spark on Ray and integrating Spark with AI libraries.
 * [pawelkaczor/ddd-leaven-akka-v2](https://github.com/pawelkaczor/ddd-leaven-akka-v2) - Sample e-commerce system #Microservices #Akka #Reactive-DDD #CQRS
-* [nymanjens/facto](https://github.com/nymanjens/facto) - Family Accounting Tool
-* [conduktor/kafka-security-manager](https://github.com/conduktor/kafka-security-manager) - Kafka ACL synchronization from CSV/YAML policies through the Admin API. Open source by Conduktor.
-* [sbt/sbt-web](https://github.com/sbt/sbt-web) - Library for building sbt plugins for the web
 * [apache/tvm-vta](https://github.com/apache/tvm-vta) - Open, Modular, Deep Learning Accelerator
+* [sbt/sbt-web](https://github.com/sbt/sbt-web) - Library for building sbt plugins for the web
+* [conduktor/kafka-security-manager](https://github.com/conduktor/kafka-security-manager) - Kafka ACL synchronization from CSV/YAML policies through the Admin API. Open source by Conduktor.
 * [http4s/blaze](https://github.com/http4s/blaze) - Blazing fast NIO microframework and Http Parser
 * [suzaku-io/boopickle](https://github.com/suzaku-io/boopickle) - Binary serialization library for efficient network communication
 * [zio/zio-kafka](https://github.com/zio/zio-kafka) - A fast Kafka client for ZIO and ZIO Streams
 * [peregin/gps-overlay-on-video](https://github.com/peregin/gps-overlay-on-video) - Telemetry (GPS) data overlay on videos
 * [nylonee/watchlistarr](https://github.com/nylonee/watchlistarr) - Customizable sync of Plex Watchlist to Sonarr/Radarr
-* [pawelkaczor/akka-ddd](https://github.com/pawelkaczor/akka-ddd) - Akka CQRS/ES framework
+* [WandererXII/lishogi](https://github.com/WandererXII/lishogi) - ☗ lishogi.org: the forever free, adless and open source shogi server forked from lichess.org ☗
 * [amplab/graphx](https://github.com/amplab/graphx) - Former GraphX development repository. GraphX has been merged into Apache Spark; please submit pull requests there.
 * [arhelmus/akka-http-rest](https://github.com/arhelmus/akka-http-rest) - Example of reactive REST service written on akka-http with slick
-* [WandererXII/lishogi](https://github.com/WandererXII/lishogi) - ☗ lishogi.org: the forever free, adless and open source shogi server forked from lichess.org ☗
+* [pawelkaczor/akka-ddd](https://github.com/pawelkaczor/akka-ddd) - Akka CQRS/ES framework
 * [inanna-malick/akka-streams-example](https://github.com/inanna-malick/akka-streams-example)
 * [vinyldns/vinyldns](https://github.com/vinyldns/vinyldns) - DNS automation and governance for streamlining DNS operations and enabling safe and secure DNS self-service
 * [sbt/sbt-git](https://github.com/sbt/sbt-git) - A git plugin for sbt
 * [baolibin/Bigdata](https://github.com/baolibin/Bigdata) - 大数据处理相关技术学习之路(持续更新中...)。 Bigdata整理 --> 慢慢滴~ 大数据相关技术包括离线处理，实时处理，OLAP等，如hadoop、spark、flink、hive、hbase、oozie...以及大数据项目，如用户画像、数据仓库等，欢迎感兴趣的小伙伴一起来开发...
-* [jmcardon/tsec](https://github.com/jmcardon/tsec) - Type-safe general-cryptography library - https://jmcardon.github.io/tsec/ *(archived)*
 * [creativescala/doodle](https://github.com/creativescala/doodle) - Compositional vector graphics in Scala / Scala.JS
+* [jmcardon/tsec](https://github.com/jmcardon/tsec) - Type-safe general-cryptography library - https://jmcardon.github.io/tsec/ *(archived)*
+* [apache/texera](https://github.com/apache/texera) - Human-AI Collaborative Data Science Using Visual Workflows
 * [boundary/ordasity](https://github.com/boundary/ordasity) - Ordasity is Boundary's library for building stateful clustered services on the JVM.
 * [datamechanics/delight](https://github.com/datamechanics/delight) - A Spark UI and Spark History Server alternative with CPU and Memory metrics! Delight is free, cross-platform, and open-source. *(archived)*
 * [derrickburns/generalized-kmeans-clustering](https://github.com/derrickburns/generalized-kmeans-clustering) - Production-ready K-Means clustering for Apache Spark with pluggable Bregman divergences (KL, Itakura-Saito, L1, etc). 6 algorithms, 740 tests, cross-version persistence. Drop-in replacement for MLlib with mathematically correct distance functions for probability distributions, spectral data, and count data.
 * [scalanlp/nak](https://github.com/scalanlp/nak) - The Nak Machine Learning Library
 * [Ldpe2G/DeepLearningForFun](https://github.com/Ldpe2G/DeepLearningForFun) - Implementation of some interesting ideas of deeplearning.
+* [EcZachly/little-book-of-pipelines](https://github.com/EcZachly/little-book-of-pipelines) - This repository goes over how to handle massive variety in data engineering
 * [apache/bahir](https://github.com/apache/bahir) - Mirror of Apache Bahir *(archived)*
-* [jamesward/koober](https://github.com/jamesward/koober)
 * [TiarkRompf/virtualization-lms-core](https://github.com/TiarkRompf/virtualization-lms-core) - A Framework for Runtime Code Generation and Compiled DSLs
 * [allenai/openie-standalone](https://github.com/allenai/openie-standalone) - Quality information extraction at web scale. Edit
-* [EcZachly/little-book-of-pipelines](https://github.com/EcZachly/little-book-of-pipelines) - This repository goes over how to handle massive variety in data engineering
-* [apache/texera](https://github.com/apache/texera) - Human-AI Collaborative Data Science Using Visual Workflows
+* [jamesward/koober](https://github.com/jamesward/koober)
 * [SpinalHDL/NaxRiscv](https://github.com/SpinalHDL/NaxRiscv)
+* [nymanjens/quizmaster](https://github.com/nymanjens/quizmaster) - A web-app for conducting a quiz over the internet
+* [chipsalliance/t1](https://github.com/chipsalliance/t1)
 * [cvrebert/lmvtfy](https://github.com/cvrebert/lmvtfy) - LMVTFY: Let Me Validate That For You
 * [lightbend/cloudflow](https://github.com/lightbend/cloudflow) - Cloudflow enables users to quickly develop, orchestrate, and operate distributed streaming applications on Kubernetes. *(archived)*
-* [nymanjens/quizmaster](https://github.com/nymanjens/quizmaster) - A web-app for conducting a quiz over the internet
-* [akka/akka-persistence-cassandra](https://github.com/akka/akka-persistence-cassandra) - A replicated Akka Persistence journal backed by Apache Cassandra
-* [chipsalliance/t1](https://github.com/chipsalliance/t1)
-* [Hydrospheredata/mist](https://github.com/Hydrospheredata/mist) - Serverless proxy for Spark cluster
-* [rpgboss/rpgboss](https://github.com/rpgboss/rpgboss) - point and click rpg game editor and engine
 * [cs-au-dk/TIP](https://github.com/cs-au-dk/TIP) - Static program analysis for TIP
+* [rpgboss/rpgboss](https://github.com/rpgboss/rpgboss) - point and click rpg game editor and engine
+* [akka/akka-persistence-cassandra](https://github.com/akka/akka-persistence-cassandra) - A replicated Akka Persistence journal backed by Apache Cassandra
+* [Hydrospheredata/mist](https://github.com/Hydrospheredata/mist) - Serverless proxy for Spark cluster
 * [neo4j/neo4j-spark-connector](https://github.com/neo4j/neo4j-spark-connector) - Neo4j Connector for Apache Spark, which provides bi-directional read/write access to Neo4j from Spark, using the Spark DataSource APIs
 * [sbt/sbt-dynver](https://github.com/sbt/sbt-dynver) - An sbt plugin to dynamically set your version from git
-* [dcaoyuan/chana](https://github.com/dcaoyuan/chana) - Realtime Data Store Based on Akka
 * [Sotera/spark-distributed-louvain-modularity](https://github.com/Sotera/spark-distributed-louvain-modularity) - Spark / graphX implementation of the distributed louvain modularity algorithm
+* [dcaoyuan/chana](https://github.com/dcaoyuan/chana) - Realtime Data Store Based on Akka
 * [Huawei-Spark/Spark-SQL-on-HBase](https://github.com/Huawei-Spark/Spark-SQL-on-HBase) - Native, optimized access to HBase Data through Spark SQL/Dataframe Interfaces
 * [eBay/Neutrino](https://github.com/eBay/Neutrino) - Neutrino is a software load balancer(SLB)
-* [djspiewak/gll-combinators](https://github.com/djspiewak/gll-combinators) - A parser combinator library based on the GLL algorithm
-* [cb372/cats-retry](https://github.com/cb372/cats-retry)
-* [projectglow/glow](https://github.com/projectglow/glow) - An open-source toolkit for large-scale genomic analysis
 * [databricks/dicer](https://github.com/databricks/dicer) - Dicer auto-sharder: Infrastructure for building sharded services
-* [sbt/sbt-ci-release](https://github.com/sbt/sbt-ci-release) - sbt plugin to automate Sonatype releases from GitHub Actions
+* [djspiewak/gll-combinators](https://github.com/djspiewak/gll-combinators) - A parser combinator library based on the GLL algorithm
+* [typelevel/cats-retry](https://github.com/typelevel/cats-retry)
+* [projectglow/glow](https://github.com/projectglow/glow) - An open-source toolkit for large-scale genomic analysis
 * [typelevel/cats-mtl](https://github.com/typelevel/cats-mtl) - cats transformer type classes.
+* [Vyxal/Vyxal](https://github.com/Vyxal/Vyxal) - A code-golfing language experience that has aspects of traditional programming languages - terse yet convenient.
 * [Verizon/remotely](https://github.com/Verizon/remotely) - An elegant RPC system for reasonable people *(archived)*
+* [sbt/sbt-ci-release](https://github.com/sbt/sbt-ci-release) - sbt plugin to automate Sonatype releases from GitHub Actions
 * [levkhomich/akka-tracing](https://github.com/levkhomich/akka-tracing) - A distributed tracing extension for Akka. Provides integration with Play framework, Spray and Akka HTTP.
 * [Stratio/Spark-MongoDB](https://github.com/Stratio/Spark-MongoDB) - Spark library for easy MongoDB access *(archived)*
-* [Vyxal/Vyxal](https://github.com/Vyxal/Vyxal) - A code-golfing language experience that has aspects of traditional programming languages - terse yet convenient.
 * [linkedin/spark-tfrecord](https://github.com/linkedin/spark-tfrecord) - Read and write Tensorflow TFRecord data from Apache Spark.
-* [banana-rdf/banana-rdf](https://github.com/banana-rdf/banana-rdf) - Banana RDF
 * [actionml/harness](https://github.com/actionml/harness) - Harness is a Machine Learning/AI Server with plugins for many algorithms including the Universal Recommender
+* [banana-rdf/banana-rdf](https://github.com/banana-rdf/banana-rdf) - Banana RDF
 * [Comcast/sirius](https://github.com/Comcast/sirius) - A distributed system library for managing application reference data
 * [nerdammer/spark-hbase-connector](https://github.com/nerdammer/spark-hbase-connector) - Connect Spark to HBase for reading and writing data with ease
 * [apache/incubator-retired-gearpump](https://github.com/apache/incubator-retired-gearpump) - Mirror of Apache Gearpump (Incubating) *(archived)*
 * [http4s/rho](https://github.com/http4s/rho) - A self documenting DSL built on http4s
 * [cb372/sbt-explicit-dependencies](https://github.com/cb372/sbt-explicit-dependencies)
-* [rockthejvm/udemy-scala-beginners](https://github.com/rockthejvm/udemy-scala-beginners)
 * [stanford-ppl/spatial](https://github.com/stanford-ppl/spatial) - Spatial: "Specify Parameterized Accelerators Through Inordinately Abstract Language"
-* [microsoft/sql-spark-connector](https://github.com/microsoft/sql-spark-connector) - Apache Spark Connector for SQL Server and Azure SQL *(archived)*
+* [rockthejvm/udemy-scala-beginners](https://github.com/rockthejvm/udemy-scala-beginners)
 * [fix-macosx/net-monitor](https://github.com/fix-macosx/net-monitor) - Toolkit for auditing "phone home" behavior on Mac OS X Yosemite.
+* [microsoft/sql-spark-connector](https://github.com/microsoft/sql-spark-connector) - Apache Spark Connector for SQL Server and Azure SQL *(archived)*
+* [llm4s/llm4s](https://github.com/llm4s/llm4s) - Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP
 * [typelevel/fs2-grpc](https://github.com/typelevel/fs2-grpc) - gRPC implementation for FS2/cats-effect
 * [ktoso/akka-raft](https://github.com/ktoso/akka-raft) - A toy project implementing RAFT on top of Akka Cluster (not prod ready) *(archived)*
 * [hbutani/spark-druid-olap](https://github.com/hbutani/spark-druid-olap) - Sparkline BI Accelerator provides fast ad-hoc query capability over Logical Cubes. This has been folded into our SNAP Platform(http://bit.ly/2oBJSpP) an Integrated BI platform on Apache Spark. *(archived)*
 * [KarolS/millfork](https://github.com/KarolS/millfork) - Millfork: a middle-level programming language targeting 6502- and Z80-based microcomputers and home consoles
 * [xebia-functional/translate-bubble-android](https://github.com/xebia-functional/translate-bubble-android) - Translations without interruptions *(archived)*
 * [cloudera-labs/SparkOnHBase](https://github.com/cloudera-labs/SparkOnHBase) - SparkOnHBase *(archived)*
+* [es-meta/esmeta](https://github.com/es-meta/esmeta) - ECMAScript Specification (ECMA-262) Metalanguage
 * [guardian/typerighter](https://github.com/guardian/typerighter) - Even if you’re the right typer, couldn’t hurt to use Typerighter!
 * [MoeOrganization/moe](https://github.com/MoeOrganization/moe) - An -OFun prototype of an Ultra Modern Perl 5
-* [llm4s/llm4s](https://github.com/llm4s/llm4s) - Agentic and LLM Programming in Scala
+* [SpinalHDL/VexiiRiscv](https://github.com/SpinalHDL/VexiiRiscv) - Like VexRiscv, but, Harder, Better, Faster, Stronger
 * [scalapb/zio-grpc](https://github.com/scalapb/zio-grpc) - ScalaPB meets ZIO: write purely functional gRPC services and clients using ZIO
-* [es-meta/esmeta](https://github.com/es-meta/esmeta) - ECMAScript Specification (ECMA-262) Metalanguage
-* [guardian/riff-raff](https://github.com/guardian/riff-raff) - The Guardian's deployment platform
 * [krasserm/akka-analytics](https://github.com/krasserm/akka-analytics) - Large-scale event processing with Akka Persistence and Apache Spark
 * [overview/overview-server](https://github.com/overview/overview-server) - Open source large document set visualization platform
 * [spark-in-action/first-edition](https://github.com/spark-in-action/first-edition) - The book's repo
 * [apache/incubator-s2graph](https://github.com/apache/incubator-s2graph) - Mirror of Apache S2Graph (Incubating) *(archived)*
 * [BIDData/BIDMat](https://github.com/BIDData/BIDMat) - A CPU and GPU-accelerated matrix library for data mining
-* [unibas-gravis/scalismo](https://github.com/unibas-gravis/scalismo) - Scalable Image Analysis and Shape Modelling
 * [hortonworks-spark/spark-atlas-connector](https://github.com/hortonworks-spark/spark-atlas-connector) - A Spark Atlas connector to track data lineage in Apache Atlas
-* [SpinalHDL/VexiiRiscv](https://github.com/SpinalHDL/VexiiRiscv) - Like VexRiscv, but, Harder, Better, Faster, Stronger
+* [unibas-gravis/scalismo](https://github.com/unibas-gravis/scalismo) - Scalable Image Analysis and Shape Modelling
 * [waps101/AlbedoMM](https://github.com/waps101/AlbedoMM) - Albedo Morphable Model
 * [sbt/sbt-onejar](https://github.com/sbt/sbt-onejar) - Packages your project using One-JAR™
-* [MichalStrehovsky/sizegame](https://github.com/MichalStrehovsky/sizegame) - Compare binary sizes of canonical Hello World in 18 different languages
 * [LinkedInAttic/scanns](https://github.com/LinkedInAttic/scanns) - A scalable nearest neighbor search library in Apache Spark
-* [jliszka/probability-monad](https://github.com/jliszka/probability-monad)
+* [MichalStrehovsky/sizegame](https://github.com/MichalStrehovsky/sizegame) - Compare binary sizes of canonical Hello World in 18 different languages
 * [scalanlp/chalk](https://github.com/scalanlp/chalk) - Chalk is a natural language processing library. *(archived)*
+* [jliszka/probability-monad](https://github.com/jliszka/probability-monad)
 * [QianmiOpen/bugatti](https://github.com/QianmiOpen/bugatti) - 运维自动化部署监控平台
-* [reactors-io/reactors](https://github.com/reactors-io/reactors) - A foundational framework for distributed programming.
+* [viperproject/gobra](https://github.com/viperproject/gobra) - Gobra is an automated, modular verifier for Go programs, based on the Viper verification infrastructure.
 * [cequence-io/openai-scala-client](https://github.com/cequence-io/openai-scala-client) - Scala client for OpenAI API and other major LLM providers
+* [reactors-io/reactors](https://github.com/reactors-io/reactors) - A foundational framework for distributed programming.
 * [dcaoyuan/spray-socketio](https://github.com/dcaoyuan/spray-socketio) - socket.io for spray
 * [foursquare/fsqio](https://github.com/foursquare/fsqio) - A monorepo that holds all of Foursquare's opensource projects
 * [oap-project/gazelle_plugin](https://github.com/oap-project/gazelle_plugin) - Native SQL Engine plugin for Spark SQL with vectorized SIMD optimizations. *(archived)*
 * [bazeltools/bazel-deps](https://github.com/bazeltools/bazel-deps) - Generate bazel dependencies for maven artifacts
 * [getclump/clump](https://github.com/getclump/clump) - A library for expressive and efficient service composition
+* [kitlangton/zio-magic](https://github.com/kitlangton/zio-magic) - Construct ZLayers automagically (w/ helpful compile-time errors) *(archived)*
 * [akka/akka-management](https://github.com/akka/akka-management) - Akka Management is a suite of tools for operating Akka Clusters.
 * [amplab/spark-indexedrdd](https://github.com/amplab/spark-indexedrdd) - An efficient updatable key-value store for Apache Spark
 * [dlwh/puck](https://github.com/dlwh/puck) - Puck is a lightning-fast parser for natural languages using GPUs
-* [kitlangton/zio-magic](https://github.com/kitlangton/zio-magic) - Construct ZLayers automagically (w/ helpful compile-time errors) *(archived)*
 * [knowitall/ollie](https://github.com/knowitall/ollie) - Ollie is a open information extractor that uses bootstrapped dependency paths.
 * [mbknor/mbknor-jackson-jsonSchema](https://github.com/mbknor/mbknor-jackson-jsonSchema) - Generate JSON Schema with Polymorphism using Jackson annotations
+* [mschuwalow/zio-todo-backend](https://github.com/mschuwalow/zio-todo-backend) - Todo-Backend (https://www.todobackend.com/) implementation using ZIO, http4s, doobie and circe
 * [silk-framework/silk](https://github.com/silk-framework/silk) - Silk Linked Data Integration Framework
 * [lightbend/paradox](https://github.com/lightbend/paradox) - Markdown documentation
 * [lomigmegard/akka-http-cors](https://github.com/lomigmegard/akka-http-cors) - Akka Http directives implementing the CORS specifications defined by W3C
-* [mschuwalow/zio-todo-backend](https://github.com/mschuwalow/zio-todo-backend) - Todo-Backend (https://www.todobackend.com/) implementation using ZIO, http4s, doobie and circe
 * [ucb-bar/dsptools](https://github.com/ucb-bar/dsptools) - A Library of Chisel3 Tools for Digital Signal Processing
 * [dragos/dragos-vscode-scala](https://github.com/dragos/dragos-vscode-scala) - *(archived)*
 * [LeechanX/Netflix-Recommender-with-Spark](https://github.com/LeechanX/Netflix-Recommender-with-Spark) - 基于Apache Spark的Netflix电影的离线与实时推荐系统
-* [kakao/s2graph](https://github.com/kakao/s2graph) - This code base is retained for historical interest only, please visit Apache Incubator Repo for latest one *(archived)*
 * [apache/hbase-connectors](https://github.com/apache/hbase-connectors) - Apache HBase Connectors
-* [zhengruifeng/spark-libFM](https://github.com/zhengruifeng/spark-libFM) - An implement of Factorization Machines (LibFM)
+* [kakao/s2graph](https://github.com/kakao/s2graph) - This code base is retained for historical interest only, please visit Apache Incubator Repo for latest one *(archived)*
 * [typelevel/cats-parse](https://github.com/typelevel/cats-parse) - A parsing library for the cats ecosystem
+* [zhengruifeng/spark-libFM](https://github.com/zhengruifeng/spark-libFM) - An implement of Factorization Machines (LibFM)
 * [unibas-gravis/parametric-face-image-generator](https://github.com/unibas-gravis/parametric-face-image-generator) - Generate fully parametric face images from the Basel Face Model 2017
 * [vaquarkhan/Apache-Kafka-poc-and-notes](https://github.com/vaquarkhan/Apache-Kafka-poc-and-notes)
 * [AbsaOSS/ABRiS](https://github.com/AbsaOSS/ABRiS) - Avro SerDe for Apache Spark structured APIs.
+* [chadyuu/riscv-chisel-book](https://github.com/chadyuu/riscv-chisel-book)
 * [Tactical-Advantage-Trading/wallet](https://github.com/Tactical-Advantage-Trading/wallet) - ECX and BTC wallet for Android. Account control tool for Tactical Advantage clients.
 * [tototoshi/slick-joda-mapper](https://github.com/tototoshi/slick-joda-mapper) - Slick with JodaTime
-* [chadyuu/riscv-chisel-book](https://github.com/chadyuu/riscv-chisel-book)
 * [CODAIT/spark-bench](https://github.com/CODAIT/spark-bench) - Benchmark Suite for Apache Spark
+* [hkust-taco/mlscript](https://github.com/hkust-taco/mlscript) - The MLscript programming language. Functional and object-oriented; structurally typed and sound; with powerful type inference. Soon to have full interop with TypeScript!
 * [midonet/midonet](https://github.com/midonet/midonet) - MidoNet is an Open Source network virtualization system for Openstack clouds
+* [ucb-bar/constellation](https://github.com/ucb-bar/constellation) - A Chisel RTL generator for network-on-chip interconnects
 * [koeninger/kafka-exactly-once](https://github.com/koeninger/kafka-exactly-once)
 * [jdegoes/functional-design](https://github.com/jdegoes/functional-design) - Exercises for the course 'Functional Design by John A. De Goes
 * [sangria-graphql/sangria-akka-http-example](https://github.com/sangria-graphql/sangria-akka-http-example) - An example GraphQL server written with akka-http, circe and sangria
 * [saurfang/spark-knn](https://github.com/saurfang/spark-knn) - k-Nearest Neighbors algorithm on Spark
-* [ucb-bar/constellation](https://github.com/ucb-bar/constellation) - A Chisel RTL generator for network-on-chip interconnects
-* [dataArtisans/flink-streaming-demo](https://github.com/dataArtisans/flink-streaming-demo)
 * [schoeberl/chisel-lab](https://github.com/schoeberl/chisel-lab) - Lab exercises for Chisel in the digital electronics 2 course at DTU
+* [dataArtisans/flink-streaming-demo](https://github.com/dataArtisans/flink-streaming-demo)
 * [scalacenter/scalajs-bundler](https://github.com/scalacenter/scalajs-bundler)
 * [titicaca/spark-iforest](https://github.com/titicaca/spark-iforest) - Isolation Forest on Spark
 * [VaughnVernon/ReactiveMessagingPatterns_ActorModel](https://github.com/VaughnVernon/ReactiveMessagingPatterns_ActorModel) - The examples for the book "Reactive Messaging Patterns with the Actor Model"
-* [hkust-taco/mlscript](https://github.com/hkust-taco/mlscript) - The MLscript programming language. Functional and object-oriented; structurally typed and sound; with powerful type inference. Soon to have full interop with TypeScript!
 * [johnynek/bosatsu](https://github.com/johnynek/bosatsu) - A python-ish pure and total functional programming language
 * [khronus/khronus](https://github.com/khronus/khronus) - A reactive time series database
 * [muuki88/sbt-native-packager-examples](https://github.com/muuki88/sbt-native-packager-examples) - A set of sbt-native-pakager examples
 * [ucb-bar/chiseltest](https://github.com/ucb-bar/chiseltest) - The batteries-included testing and formal verification library for Chisel-based RTL designs. *(archived)*
 * [unibas-gravis/basel-face-pipeline](https://github.com/unibas-gravis/basel-face-pipeline)
-* [viperproject/gobra](https://github.com/viperproject/gobra) - Gobra is an automated, modular verifier for Go programs, based on the Viper verification infrastructure.
-* [smallnest/douban-recommender](https://github.com/smallnest/douban-recommender) - 基于Spark ML实现的豆瓣电影推荐系统 *(archived)*
 * [snowflakedb/spark-snowflake](https://github.com/snowflakedb/spark-snowflake) - Snowflake Data Source for Apache Spark.
+* [smallnest/douban-recommender](https://github.com/smallnest/douban-recommender) - 基于Spark ML实现的豆瓣电影推荐系统 *(archived)*
 * [wix-incubator/exodus](https://github.com/wix-incubator/exodus) - Easily migrate your JVM code from Maven to Bazel
 * [databrickslabs/overwatch](https://github.com/databrickslabs/overwatch) - THIS PROJECT IS DEPRECATED. Capture deep metrics on one or all assets within a Databricks workspace *(archived)*
 * [iron-io/dockerworker](https://github.com/iron-io/dockerworker) - The new IronWorker workflow examples. Test locally, then upload and start queuing jobs!
+* [digital-preservation/csv-validator](https://github.com/digital-preservation/csv-validator) - CSV Validation Tool and API (CSV Schema RI)
+* [bu-icsg/dana](https://github.com/bu-icsg/dana) - Dynamically Allocated Neural Network Accelerator for the RISC-V Rocket Microprocessor in Chisel
 * [jboner/akka-crdt](https://github.com/jboner/akka-crdt) - Server-managed CRDTs based on Akka
 * [ucb-bar/riscv-torture](https://github.com/ucb-bar/riscv-torture) - RISC-V Torture Test
-* [bu-icsg/dana](https://github.com/bu-icsg/dana) - Dynamically Allocated Neural Network Accelerator for the RISC-V Rocket Microprocessor in Chisel
-* [digital-preservation/csv-validator](https://github.com/digital-preservation/csv-validator) - CSV Validation Tool and API (CSV Schema RI)
 * [krasserm/akka-persistence-cassandra](https://github.com/krasserm/akka-persistence-cassandra) - A replicated Akka Persistence journal backed by Apache Cassandra
 * [guardian/gu-who](https://github.com/guardian/gu-who) - answering: who are all these users in my GitHub org? *(archived)*
 * [kurrent-io/EventStore.JVM](https://github.com/kurrent-io/EventStore.JVM) - Event Store JVM Client *(archived)*
-* [lancewalton/treelog](https://github.com/lancewalton/treelog) - Allows logging in a tree structure so that comprehensive logging does not become incomprehensible
-* [FRosner/drunken-data-quality](https://github.com/FRosner/drunken-data-quality) - Spark package for checking data quality
-* [ReactiveDesignPatterns/CodeSamples](https://github.com/ReactiveDesignPatterns/CodeSamples) - Code snippets appearing in the book are excerpts from these complete and tested samples.
-* [dcaoyuan/spray-websocket](https://github.com/dcaoyuan/spray-websocket) - WebSocket for spray-can
-* [stanford-ppl/Delite](https://github.com/stanford-ppl/Delite) - The Delite Git Repo
-* [ClickHouse/spark-clickhouse-connector](https://github.com/ClickHouse/spark-clickhouse-connector) - Spark ClickHouse Connector build on DataSourceV2 API
-* [FlinkML/flink-tensorflow](https://github.com/FlinkML/flink-tensorflow) - flink-tensorflow - TensorFlow support for Apache Flink *(archived)*
-* [ldaniels528/trifecta](https://github.com/ldaniels528/trifecta) - Trifecta is a web-based and CLI tool that simplifies inspecting Kafka messages and Zookeeper data. Additionally, the CLI tool provides the capability to import/export data to/from ElasticSearch and MongoDB.
-* [nafg/reactive](https://github.com/nafg/reactive) - A simple FRP library and a web UI framework built on it *(archived)*
 * [starlake-ai/starflow](https://github.com/starlake-ai/starflow) - Declarative text based tool for data analysts and engineers to extract, load, transform and orchestrate their data pipelines.
+* [FRosner/drunken-data-quality](https://github.com/FRosner/drunken-data-quality) - Spark package for checking data quality
+* [lancewalton/treelog](https://github.com/lancewalton/treelog) - Allows logging in a tree structure so that comprehensive logging does not become incomprehensible
+* [ReactiveDesignPatterns/CodeSamples](https://github.com/ReactiveDesignPatterns/CodeSamples) - Code snippets appearing in the book are excerpts from these complete and tested samples.
+* [stanford-ppl/Delite](https://github.com/stanford-ppl/Delite) - The Delite Git Repo
+* [dcaoyuan/spray-websocket](https://github.com/dcaoyuan/spray-websocket) - WebSocket for spray-can
+* [ldaniels528/trifecta](https://github.com/ldaniels528/trifecta) - Trifecta is a web-based and CLI tool that simplifies inspecting Kafka messages and Zookeeper data. Additionally, the CLI tool provides the capability to import/export data to/from ElasticSearch and MongoDB.
+* [FlinkML/flink-tensorflow](https://github.com/FlinkML/flink-tensorflow) - flink-tensorflow - TensorFlow support for Apache Flink *(archived)*
 * [lift-project/lift](https://github.com/lift-project/lift) - The Lift programming language and compiler
 * [maxcom/lorsource](https://github.com/maxcom/lorsource) - Linux.org.ru website engine
+* [nafg/reactive](https://github.com/nafg/reactive) - A simple FRP library and a web UI framework built on it *(archived)*
+* [ClickHouse/spark-clickhouse-connector](https://github.com/ClickHouse/spark-clickhouse-connector) - Spark ClickHouse Connector build on DataSourceV2 API
 * [nkallen/querulous](https://github.com/nkallen/querulous) - An agreeable way to talk to your database.
+* [Adi23041999/UpstateLiberty](https://github.com/Adi23041999/UpstateLiberty)
 * [mkuthan/example-spark](https://github.com/mkuthan/example-spark) - Spark, Spark Streaming and Spark SQL unit testing strategies
 * [patriknw/akka-data-replication](https://github.com/patriknw/akka-data-replication) - Replication of CRDTs in Akka Cluster
 * [jamesward/play-auto-refresh](https://github.com/jamesward/play-auto-refresh)
-* [joa/apparat](https://github.com/joa/apparat) - A framework to optmize ABC, SWC and SWF files.
 * [phatak-dev/spark2.0-examples](https://github.com/phatak-dev/spark2.0-examples) - Examples of Spark 2.0
+* [VCA-EPFL/FSA](https://github.com/VCA-EPFL/FSA) - FSA: Fusing FlashAttention within a Single Systolic Array
+* [joa/apparat](https://github.com/joa/apparat) - A framework to optmize ABC, SWC and SWF files.
 * [SingularityKChen/dl_accelerator](https://github.com/SingularityKChen/dl_accelerator) - Deep Learning Accelerator Based on Eyeriss V2 Architecture with custom RISC-V extended instructions
 * [strongtyped/active-slick](https://github.com/strongtyped/active-slick) - Slick extensions for record lifecycle management *(archived)*
 * [skrusche63/spark-elastic](https://github.com/skrusche63/spark-elastic) - This project combines Apache Spark and Elasticsearch to enable mining & prediction for Elasticsearch.
 * [pawelkaczor/ddd-leaven-akka](https://github.com/pawelkaczor/ddd-leaven-akka) - Reactive DDD with Akka
 * [Stratio/spark-rabbitmq](https://github.com/Stratio/spark-rabbitmq) - RabbitMQ Spark Streaming receiver *(archived)*
 * [AbsaOSS/spline-spark-agent](https://github.com/AbsaOSS/spline-spark-agent) - Spline agent for Apache Spark
-* [Adi23041999/UpstateLiberty](https://github.com/Adi23041999/UpstateLiberty)
 * [hseeberger/constructr](https://github.com/hseeberger/constructr) - Coordinated (etcd, ...) cluster construction for dynamic (cloud, containers) environments *(archived)*
 * [Qihoo360/XSQL](https://github.com/Qihoo360/XSQL) - Unified SQL Analytics Engine Based on SparkSQL
 * [sunbow1/SparkMLlibDeepLearn](https://github.com/sunbow1/SparkMLlibDeepLearn) - SparkMLlibDeepLearn深度学习
-* [VCA-EPFL/FSA](https://github.com/VCA-EPFL/FSA) - FSA: Fusing FlashAttention within a Single Systolic Array
 * [lightbend/kafka-with-akka-streams-kafka-streams-tutorial](https://github.com/lightbend/kafka-with-akka-streams-kafka-streams-tutorial) - Code samples for the Lightbend tutorial on writing microservices with Akka Streams, Kafka Streams, and Kafka
 * [neoremind/kraps-rpc](https://github.com/neoremind/kraps-rpc) - A RPC framework leveraging Spark RPC module
 * [headinthebox/CourseraCodeSamplesReactiveProgramming](https://github.com/headinthebox/CourseraCodeSamplesReactiveProgramming)
+* [VirtusLab/orca](https://github.com/VirtusLab/orca) - Deterministic, AI-driven development flows.
 * [cld378632668/A-community-detect-System-based-on-GraphX](https://github.com/cld378632668/A-community-detect-System-based-on-GraphX) - 图计算和图存储在国内兴起于2012年，此项目为我的本科毕业设计，本人现在TOP厂商工作，工作要求不方便公开透露公司，曾研究图数据库2年，实验室数据库技术从2000年以前开始积累，对外低调，如有工作需要可以推荐！
-* [laserdisc-io/fs2-aws](https://github.com/laserdisc-io/fs2-aws) - fs2 utilities to interact with AWS
-* [deng0515001/lnglat2Geo](https://github.com/deng0515001/lnglat2Geo) - 经纬度转省市区县乡镇离线包，采用空间查询算法，速度快(单线程5w次/s)，省市区县100%准确率。
 * [djspiewak/emm](https://github.com/djspiewak/emm) - A general monad for managing stacking effects *(archived)*
-* [echen/link-prediction](https://github.com/echen/link-prediction) - Solution to Facebook's link prediction contest on Kaggle.
-* [walfie/gbf-raidfinder](https://github.com/walfie/gbf-raidfinder) - Granblue Raid Finder (Archived: Granblue no longer has raid tweets) *(archived)*
+* [laserdisc-io/fs2-aws](https://github.com/laserdisc-io/fs2-aws) - fs2 utilities to interact with AWS
 * [cookeem/CookIM](https://github.com/cookeem/CookIM) - Distributed web chat application base websocket built on akka.
-* [input-output-hk/scrypto](https://github.com/input-output-hk/scrypto) - Cryptographic primitives for Scala
+* [echen/link-prediction](https://github.com/echen/link-prediction) - Solution to Facebook's link prediction contest on Kaggle.
+* [deng0515001/lnglat2Geo](https://github.com/deng0515001/lnglat2Geo) - 经纬度转省市区县乡镇离线包，采用空间查询算法，速度快(单线程5w次/s)，省市区县100%准确率。
 * [Duhemm/sbt-errors-summary](https://github.com/Duhemm/sbt-errors-summary) - sbt plugin to show a summary of compilation messages.
+* [input-output-hk/scrypto](https://github.com/input-output-hk/scrypto) - Cryptographic primitives for Scala
+* [walfie/gbf-raidfinder](https://github.com/walfie/gbf-raidfinder) - Granblue Raid Finder (Archived: Granblue no longer has raid tweets) *(archived)*
 * [krasserm/akka-persistence-kafka](https://github.com/krasserm/akka-persistence-kafka) - A replicated Akka Persistence journal backed by Apache Kafka
 * [leon/play-salat](https://github.com/leon/play-salat) - MongoDB / Salat plugin for Play 2 [MOVED] *(archived)*
 * [non/antimirov](https://github.com/non/antimirov) - algebraic manipulation of regular expressions
-* [wuhx/shelldroid](https://github.com/wuhx/shelldroid) - Create Virtual Environment for your Android Apps
 * [sbt/sbt-github-actions](https://github.com/sbt/sbt-github-actions) - An sbt plugin which makes it easier to build with GitHub Actions
+* [wuhx/shelldroid](https://github.com/wuhx/shelldroid) - Create Virtual Environment for your Android Apps
 * [jflanigan/jamr](https://github.com/jflanigan/jamr) - JAMR Parser and Generator
 * [mrsqueeze/spark-hash](https://github.com/mrsqueeze/spark-hash) - Locality Sensitive Hashing for Apache Spark
 * [apache/pekko-http](https://github.com/apache/pekko-http) - The Streaming-first HTTP server/module of Apache Pekko
@@ -1565,29 +1563,28 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [lagom/online-auction-scala](https://github.com/lagom/online-auction-scala) - *(archived)*
 * [ProjectSeptemberInc/freek](https://github.com/ProjectSeptemberInc/freek) - Freek, a freaky simple Free to combine your DSL seamlessly
 * [nadimbahadoor/allaboutscala](https://github.com/nadimbahadoor/allaboutscala) - Source code for www.allaboutscala.com tutorials
-* [jdegoes/zio-workshop](https://github.com/jdegoes/zio-workshop) - Real World Functional Programming with ZIO
 * [sifive/sifive-blocks](https://github.com/sifive/sifive-blocks) - Common RTL blocks used in SiFive's projects
+* [jdegoes/zio-workshop](https://github.com/jdegoes/zio-workshop) - Real World Functional Programming with ZIO
 * [to-ithaca/libra](https://github.com/to-ithaca/libra) - A dimensional analysis library based on dependent types
 * [typelevel/feral](https://github.com/typelevel/feral) - Feral cats are homeless, feral functions are serverless
 * [dbpedia/lookup](https://github.com/dbpedia/lookup) - Outputs a list of ranked DBpedia resources for a search string.
 * [jdegoes/functional-effects](https://github.com/jdegoes/functional-effects) - The exercises for the Functional Effects workshop
 * [julienrf/play-json-derived-codecs](https://github.com/julienrf/play-json-derived-codecs)
-* [VirtusLab/orca](https://github.com/VirtusLab/orca) - Deterministic, AI-driven development flows.
-* [Y1ran/Spark-The-Definitive-Guide-Chinese-Traslation-2019](https://github.com/Y1ran/Spark-The-Definitive-Guide-Chinese-Traslation-2019) - Spark权威指南( Spark The Definitive Guide) -中文版翻译项目
+* [fauna/faunadb](https://github.com/fauna/faunadb)
 * [gregdurrett/berkeley-entity](https://github.com/gregdurrett/berkeley-entity) - The Berkeley Entity Resolution System jointly solves the problems of named entity recognition, coreference resolution, and entity linking with a feature-rich discriminative model.
+* [Y1ran/Spark-The-Definitive-Guide-Chinese-Traslation-2019](https://github.com/Y1ran/Spark-The-Definitive-Guide-Chinese-Traslation-2019) - Spark权威指南( Spark The Definitive Guide) -中文版翻译项目
 * [mc2-project/opaque-sql](https://github.com/mc2-project/opaque-sql) - An encrypted data analytics platform
 * [ShapeNet/shapenet-viewer](https://github.com/ShapeNet/shapenet-viewer) - ShapeNet Viewer
+* [typelevel/grackle](https://github.com/typelevel/grackle) - Grackle: Functional GraphQL for the Typelevel stack
 * [cb372/scala-typed-holes](https://github.com/cb372/scala-typed-holes)
 * [mdr/ascii-graphs](https://github.com/mdr/ascii-graphs) - Parse ASCII art diagrams of graphs (nodes and edges)
 * [ScalaConsultants/reactive-rabbit](https://github.com/ScalaConsultants/reactive-rabbit) - Reactive Streams driver for AMQP protocol. Powered by RabbitMQ library.
-* [typelevel/grackle](https://github.com/typelevel/grackle) - Grackle: Functional GraphQL for the Typelevel stack
-* [fauna/faunadb](https://github.com/fauna/faunadb)
 * [typelevel/machinist](https://github.com/typelevel/machinist) - Spire's macros for zero-cost operator enrichment *(archived)*
-* [Nycto/Hasher](https://github.com/Nycto/Hasher) - A small Scala library for easily generating hashes (md5, sha1, sha256, sha512, crc32, bcrypt, hmacs, pbkdf2)
-* [dbpedia-spotlight/dbpedia-spotlight-model](https://github.com/dbpedia-spotlight/dbpedia-spotlight-model) - DBpedia Spotlight is a tool for automatically annotating mentions of DBpedia resources in text. Improving Efficiency and Accuracy in Multilingual Entity Extraction approach
-* [MaxXSoft/Fuxi](https://github.com/MaxXSoft/Fuxi) - Fuxi (伏羲) is a 32-bit pipelined RISC-V processor written in Chisel.
 * [twitter/twemoji-parser](https://github.com/twitter/twemoji-parser) - A simple library for identifying emoji entities within a string in order to render them as Twemoji.
 * [xebia-functional/nine-cards-v2](https://github.com/xebia-functional/nine-cards-v2) - An Open Source Android Launcher built with Scala on Android *(archived)*
+* [dbpedia-spotlight/dbpedia-spotlight-model](https://github.com/dbpedia-spotlight/dbpedia-spotlight-model) - DBpedia Spotlight is a tool for automatically annotating mentions of DBpedia resources in text. Improving Efficiency and Accuracy in Multilingual Entity Extraction approach
+* [MaxXSoft/Fuxi](https://github.com/MaxXSoft/Fuxi) - Fuxi (伏羲) is a 32-bit pipelined RISC-V processor written in Chisel. Synthesizable and Linux capable.
+* [Nycto/Hasher](https://github.com/Nycto/Hasher) - A small Scala library for easily generating hashes (md5, sha1, sha256, sha512, crc32, bcrypt, hmacs, pbkdf2)
 * [banzaicloud/spark-metrics](https://github.com/banzaicloud/spark-metrics) - Spark metrics related custom classes and sinks (e.g. Prometheus)
 * [polomarcus/Spark-Structured-Streaming-Examples](https://github.com/polomarcus/Spark-Structured-Streaming-Examples) - Spark Structured Streaming / Kafka / Cassandra / Elastic
 * [tofu-tf/derevo](https://github.com/tofu-tf/derevo) - Multiple instance derivations inside a single macro annotation
@@ -1595,6 +1592,7 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [CM-Well/CM-Well](https://github.com/CM-Well/CM-Well) - CM-Well - a data warehouse for your knowledge graph
 * [unibas-gravis/basel-face-model-viewer](https://github.com/unibas-gravis/basel-face-model-viewer) - Simple Viewer for the Basel Face Model 2017
 * [sclasen/akka-kafka](https://github.com/sclasen/akka-kafka)
+* [boldradius/akka-dddd-template](https://github.com/boldradius/akka-dddd-template) - Akka DDDD template using CQRS/ES with a Distributed Domain
 * [yaooqinn/spark-authorizer](https://github.com/yaooqinn/spark-authorizer) - A Spark SQL extension which provides SQL Standard Authorization for Apache Spark | This repo is contributed to Apache Kyuubi | 项目已迁移至 Apache Kyuubi
 * [t3hnar/scala-bcrypt](https://github.com/t3hnar/scala-bcrypt) - Scala wrapper for jBcrypt + pom.xml inside
 * [bplawler/crawler](https://github.com/bplawler/crawler) - Scala DSL for web crawling
@@ -1608,3 +1606,4 @@ A curated list of awesome Scala frameworks, libraries and software.
 * [roboscala/sbt-robovm](https://github.com/roboscala/sbt-robovm) - An sbt plugin for iOS development in Scala
 * [scalacenter/advisoryboard](https://github.com/scalacenter/advisoryboard) - Scala Center Advisory Board planning
 * [mikolak-net/travesty](https://github.com/mikolak-net/travesty) - Diagram- and graph-generating library for Akka Streams
+* [guardian/riff-raff](https://github.com/guardian/riff-raff) - The Guardian's deployment platform
